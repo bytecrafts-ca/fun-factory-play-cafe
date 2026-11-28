@@ -86,7 +86,7 @@ export const siteConfig = {
   },
   waiverUrl:
     process.env.NEXT_PUBLIC_WAIVER_URL ??
-    "https://form.jotform.com/261257549756066",
+    "https://www.jotform.com/261257549756066",
   heroImage: {
     src: "/hero.webp",
     alt: "Children having fun with colorful balls in a bright indoor play space",

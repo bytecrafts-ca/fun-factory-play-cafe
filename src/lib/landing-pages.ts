@@ -78,7 +78,7 @@ export const landingPages: LandingPage[] = [
     },
     ctas: [
       { label: "View Drop-In Rates", href: "/play" },
-      { label: "Sign Waiver Online", href: "https://form.jotform.com/261257549756066", external: true, variant: "peach" },
+      { label: "Sign Waiver Online", href: "https://www.jotform.com/261257549756066", external: true, variant: "peach" },
     ],
     sections: [
       {
