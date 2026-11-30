@@ -129,7 +129,7 @@ export const guides: Guide[] = [
         paragraphs: [
           "A smooth indoor playground visit starts at home. Every child needs a signed waiver before they can play. At Fun Factory you can complete the waiver online so the front desk line moves faster when you arrive at 1420 Bayly St., Unit 15 in Pickering.",
           "Pack socks for every child and every adult. We are a socks-only facility. Reception sells socks for $3 if you need a pair. Leave outside drinks at home. Nut-free snacks from outside are welcome if you want something specific for picky eaters.",
-          "Check hours before you go. We are open Monday 9:30 am to 2:00 pm, Tuesday 3:00 pm to 7:30 pm, Thursday 12:00 pm to 7:30 pm with 50% off drop-in admissions after 3:30 pm on both days, and Friday through Sunday 9:30 am to 8:30 pm. We are closed on Wednesdays.",
+          "Check hours before you go. We are open Monday 9:30 am to 2:00 pm, Tuesday 3:00 pm to 7:30 pm, Thursday 12:00 pm to 7:30 pm with 50% off drop-in admissions after 3:00 pm on both days, and Friday through Sunday 9:30 am to 8:30 pm. We are closed on Wednesdays.",
         ],
       },
       {
@@ -151,7 +151,7 @@ export const guides: Guide[] = [
       {
         heading: "Tips from regular Durham families",
         paragraphs: [
-          "Tuesday and Thursday afternoons are a strong value play if your schedule is flexible. After 3:30 pm, drop-in admissions are half price. Monday and weekend morning visits tend to skew younger, which suits toddlers and preschoolers.",
+          "Tuesday and Thursday afternoons are a strong value play if your schedule is flexible. After 3:00 pm, drop-in admissions are half price. Monday and weekend morning visits tend to skew younger, which suits toddlers and preschoolers.",
           "Bring a change of clothes for toddlers who work up a sweat. Label water bottles if you pack them for the car, since outside drinks cannot come inside.",
           "If you are planning a return visit or a birthday party later in the year, ask about loyalty points on regular drop-in visits and weekday party discounts. Many Durham families try drop-in first, then book a party once they see the layout.",
           "First visits feel smoother when you set expectations with kids ahead of time. Explain that socks stay on, running is for the play structures, and you will take breaks for snacks. That short talk prevents meltdowns at the door.",
@@ -335,7 +335,7 @@ export const guides: Guide[] = [
         heading: "Is a play centre party worth it?",
         paragraphs: [
           "For many Pickering parents the math is simple. A $499 Active Fun Party replaces separate bills for venue, entertainment, food, and cleanup. Kids play on real structures instead of sitting at a restaurant table, and you are not vacuuming confetti at 9 pm.",
-          "Drop-in visits are a low-cost way to preview the space before you commit. Ages 4 to 13 pay $14 for unlimited play. Try a Tuesday or Thursday after 3:30 pm for half-price admission if you are scouting venues on a budget.",
+          "Drop-in visits are a low-cost way to preview the space before you commit. Ages 4 to 13 pay $14 for unlimited play. Try a Tuesday or Thursday after 3:00 pm for half-price admission if you are scouting venues on a budget.",
           "Ready to lock a date? Book online and share e-vites from your package. Our team is at (647) 824-8389 if you have questions about room size or guest counts.",
           "Compare apples to apples when you get quotes from other Pickering venues. Ask whether pizza, cake, drinks, and a host are included or billed separately. Hidden add-ons are where budgets blow past expectations.",
         ],
@@ -426,7 +426,7 @@ export const guides: Guide[] = [
           "Address: 1420 Bayly St., Unit 15, Pickering, ON L1W 3R4. Free parking in the plaza. Enter through the main Fun Factory doors and head to the front desk for drop-in or party check-in.",
           "Bring socks, signed waivers, and payment for admission. We accept cash, credit, and debit. Access 2 Card holders get $2 off drop-in rates.",
           "Two adults per family are included with child admission. Supervision is required at all times. Play structures are designed for active kids, so stay within sight even when you are seated.",
-          "Hours: Monday 9:30 am to 2:00 pm, Tuesday 3:00 pm to 7:30 pm, Thursday 12:00 pm to 7:30 pm (50% off admissions after 3:30 pm), Friday to Sunday 9:30 am to 8:30 pm. Closed Wednesdays. Check our contact page for holiday exceptions.",
+          "Hours: Monday 9:30 am to 2:00 pm, Tuesday 3:00 pm to 7:30 pm, Thursday 12:00 pm to 7:30 pm (50% off admissions after 3:00 pm), Friday to Sunday 9:30 am to 8:30 pm. Closed Wednesdays. Check our contact page for holiday exceptions.",
           "Strollers can usually stay near seating areas. Lock valuables in your car and keep phones in pockets while supervising active climbers.",
         ],
       },
@@ -608,7 +608,7 @@ export const guides: Guide[] = [
         paragraphs: [
           "Tag-team with another adult if you can. One parent supervises while the other orders. If you are solo, pick a seat with a clear sight line and order when your child is in a calmer stretch of play.",
           "Remember outside drinks cannot enter the facility. Finish drive-through coffee in the car or order from Littles & Lattés once inside.",
-          "Tuesday and Thursday afternoons offer 50% off drop-in admissions after 3:30 pm. Pair a discounted play session with a coffee and you have an affordable after-school routine.",
+          "Tuesday and Thursday afternoons offer 50% off drop-in admissions after 3:00 pm. Pair a discounted play session with a coffee and you have an affordable after-school routine.",
         ],
       },
       {
@@ -706,7 +706,7 @@ export const guides: Guide[] = [
         paragraphs: [
           "When you compare quotes, list what each venue charges extra for: pizza slices, drinks, paper goods, and time extensions. Fun Factory lists package inclusions clearly so you can match headcount to tier.",
           "Weekday parties Monday through Thursday save $50. Ajax families with flexible schedules can book Thursday after school and still make the evening slot.",
-          "Drop-in scouting visits help. Ajax parents can visit on a Tuesday or Thursday after 3:30 pm for half-price admission, walk the floor, and decide if the space fits their crowd before booking.",
+          "Drop-in scouting visits help. Ajax parents can visit on a Tuesday or Thursday after 3:00 pm for half-price admission, walk the floor, and decide if the space fits their crowd before booking.",
         ],
       },
       {
@@ -782,7 +782,7 @@ export const guides: Guide[] = [
         heading: "Why indoor play centres fill up on breaks",
         paragraphs: [
           "School breaks turn weekdays into Saturdays. Parents still work. Camps book up. Weather is unpredictable. Indoor play centres absorb that demand with open hours and drop-in admission.",
-          "Fun Factory sees spikes during March break, summer weeks, and the December holidays. Plan around opening time if you want a quieter first hour, or use Tuesday and Thursday half-price afternoons after 3:30 pm when older kids are tired and toddlers thrive.",
+          "Fun Factory sees spikes during March break, summer weeks, and the December holidays. Plan around opening time if you want a quieter first hour, or use Tuesday and Thursday half-price afternoons after 3:00 pm when older kids are tired and toddlers thrive.",
           "Regular hours for break-week planning: Monday 9:30 am to 2:00 pm, Tuesday 3:00 pm to 7:30 pm, Thursday 12:00 pm to 7:30 pm, and Friday to Sunday 9:30 am to 8:30 pm. Closed Wednesdays, so check the play page for special break-week hours.",
         ],
       },
@@ -790,7 +790,7 @@ export const guides: Guide[] = [
         heading: "Budget-friendly break strategies",
         paragraphs: [
           "Drop-in admission for ages 4 to 13 is $14 with unlimited play time. Ages 1 to 3 are $10. Under 1 year is $5, or free with a paying sibling. That beats many single-session classes when you can stay three hours.",
-          "Half-price Tuesday and Thursday admissions after 3:30 pm stretch a break-week budget. Pair it with loyalty points: regular visits earn 10 points per full-price drop-in, and 100 points redeem for a free admission.",
+          "Half-price Tuesday and Thursday admissions after 3:00 pm stretch a break-week budget. Pair it with loyalty points: regular visits earn 10 points per full-price drop-in, and 100 points redeem for a free admission.",
           "Access 2 Card holders save $2 per drop-in. Bring the card to the desk each visit.",
         ],
       },

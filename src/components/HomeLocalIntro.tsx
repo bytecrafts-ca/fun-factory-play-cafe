@@ -73,7 +73,7 @@ export function HomeLocalIntro() {
             <p>
               Buy drop-in admissions online or pay at the front desk, with unlimited play time. Birthday
               packages include a private room, playtime, pizza, cake, juice, e-vites, and a party
-              host. Every Tuesday and Thursday, enjoy 50% off drop-in admissions after 3:30 pm.
+              host. Every Tuesday and Thursday, enjoy 50% off drop-in admissions after 3:00 pm.
             </p>
             <div className="flex flex-wrap gap-3 pt-2">
               <Button href="/play" variant="primary" size="md">

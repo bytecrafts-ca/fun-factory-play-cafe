@@ -287,7 +287,7 @@ export const faqItems: FaqItem[] = [
       {
         type: "text",
         value:
-          "Yes. Visit every Tuesday and Thursday from 3:30 pm for 50% off all drop-in admissions. Tuesday we open at 3:00 pm. Thursday we open at 12:00 pm.",
+          "Yes. Visit every Tuesday and Thursday from 3:00 pm for 50% off all drop-in admissions. Tuesday we open at 3:00 pm. Thursday we open at 12:00 pm.",
       },
     ],
   },
@@ -613,7 +613,7 @@ export function getTueThuPromoEventSchema() {
     "@type": "Event",
     name: "50% Off Drop-In Admissions",
     description:
-      "Every Tuesday and Thursday, drop-in admissions are 50% off after 3:30 pm at Fun Factory Play Café in Pickering.",
+      "Every Tuesday and Thursday, drop-in admissions are 50% off after 3:00 pm at Fun Factory Play Café in Pickering.",
     eventAttendanceMode: "https://schema.org/OfflineEventAttendanceMode",
     eventStatus: "https://schema.org/EventScheduled",
     location: {
@@ -648,7 +648,7 @@ export const pageSeo = {
   play: {
     title: "Indoor Playground Pickering | Drop-In Play & Admissions",
     description:
-      "Drop-in indoor play at Fun Factory Pickering on Bayly St. Unlimited play, toddler zone, pay at desk. Tue & Thu 50% off after 3:30 pm. Sign waiver online.",
+      "Drop-in indoor play at Fun Factory Pickering on Bayly St. Unlimited play, toddler zone, pay at desk. Tue & Thu 50% off after 3:00 pm. Sign waiver online.",
     path: "/play",
     keywords: [
       "indoor playground Pickering",

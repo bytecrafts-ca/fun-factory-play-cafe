@@ -63,7 +63,7 @@ export const landingPages: LandingPage[] = [
     seo: {
       title: "Indoor Playground Pickering ON | Fun Factory Play Café",
       description:
-        "Fun Factory is Pickering's indoor playground on Bayly St. Drop-in play for toddlers to teens, toddler zone, café for parents. Tue/Thu 50% off after 3:30 pm. (647) 824-8389.",
+        "Fun Factory is Pickering's indoor playground on Bayly St. Drop-in play for toddlers to teens, toddler zone, café for parents. Tue/Thu 50% off after 3:00 pm. (647) 824-8389.",
       path: "/pickering-indoor-playground",
       keywords: [
         "indoor playground Pickering",
@@ -94,7 +94,7 @@ export const landingPages: LandingPage[] = [
         paragraphs: [
           "Fun Factory is a socks-only facility. Bring socks for every child and adult, or purchase them at reception for $3. A signed waiver is required for each child before play. Nut-free outside food is welcome; outside drinks are not permitted.",
           "Admission is charged by age group. Under 1 year is $5 (free with a paying sibling). Ages 1 to 3 are $10, ages 4 to 13 are $14, and ages 14 to 17 are $10. Access 2 Card holders receive $2 off drop-in admission rates.",
-          "Every Tuesday and Thursday, drop-in admissions are 50% off after 3:30 pm. Tuesday we open at 3:00 pm. Thursday we open at 12:00 pm. While kids play, parents can order from Littles & Lattés Café on site.",
+          "Every Tuesday and Thursday, drop-in admissions are 50% off after 3:00 pm. Tuesday we open at 3:00 pm. Thursday we open at 12:00 pm. While kids play, parents can order from Littles & Lattés Café on site.",
         ],
       },
       {
@@ -299,7 +299,7 @@ export const landingPages: LandingPage[] = [
     seo: {
       title: "Indoor Play Near Ajax ON | Fun Factory Pickering",
       description:
-        "Looking for indoor play near Ajax? Fun Factory Pickering offers unlimited drop-in play, toddler zones & café. Minutes from Ajax via Bayly St. Tue/Thu 50% off after 3:30 pm.",
+        "Looking for indoor play near Ajax? Fun Factory Pickering offers unlimited drop-in play, toddler zones & café. Minutes from Ajax via Bayly St. Tue/Thu 50% off after 3:00 pm.",
       path: "/ajax-indoor-play",
       keywords: ["indoor playground near Ajax", "indoor play Ajax Pickering", "kids activities Ajax"],
     },
@@ -318,7 +318,7 @@ export const landingPages: LandingPage[] = [
       {
         heading: "What Ajax parents like about Fun Factory",
         paragraphs: [
-          "Unlimited play time means you are not watching the clock. Tuesday and Thursday afternoons offer 50% off drop-in admissions after 3:30 pm, which is popular with families coming from Ajax after school.",
+          "Unlimited play time means you are not watching the clock. Tuesday and Thursday afternoons offer 50% off drop-in admissions after 3:00 pm, which is popular with families coming from Ajax after school.",
           "Littles & Lattés Café on site means parents can grab coffee or matcha while supervising. The play café setup is especially helpful for playdates when adults want to stay comfortable for more than thirty minutes.",
           "If you are comparing indoor playground options near Ajax, also consider our birthday party packages for your next celebration. Many Ajax families book parties with us because of the combined play floor and private room setup.",
         ],
@@ -376,7 +376,7 @@ export const landingPages: LandingPage[] = [
       {
         heading: "Combine parties with drop-in play or café visits",
         paragraphs: [
-          "Many Whitby families discover Fun Factory through a birthday party and return for drop-in play on Tuesdays or Thursdays when half-price admissions apply after 3:30 pm. Littles & Lattés Café makes repeat visits easy for parents who want quality coffee on site.",
+          "Many Whitby families discover Fun Factory through a birthday party and return for drop-in play on Tuesdays or Thursdays when half-price admissions apply after 3:00 pm. Littles & Lattés Café makes repeat visits easy for parents who want quality coffee on site.",
         ],
       },
     ],
@@ -431,7 +431,7 @@ export const landingPages: LandingPage[] = [
         heading: "Drop-in rates and weekday deals",
         paragraphs: [
           "Admission is charged per child by age: under 1 is $5 (free with a paying sibling), ages 1 to 3 are $10, ages 4 to 13 are $14, and ages 14 to 17 are $10. Two adults per family are included.",
-          "Every Tuesday and Thursday, drop-in admission is 50% off after 3:30 pm. You can buy tickets online ahead of time or pay at the front desk.",
+          "Every Tuesday and Thursday, drop-in admission is 50% off after 3:00 pm. You can buy tickets online ahead of time or pay at the front desk.",
         ],
       },
       {
@@ -510,7 +510,7 @@ export const landingPages: LandingPage[] = [
       {
         heading: "Drop-in play between parties",
         paragraphs: [
-          "Outside of parties, families visit for drop-in play with no time limit. Tuesday and Thursday admissions are 50% off after 3:30 pm, and you can buy tickets online before you leave home.",
+          "Outside of parties, families visit for drop-in play with no time limit. Tuesday and Thursday admissions are 50% off after 3:00 pm, and you can buy tickets online before you leave home.",
         ],
       },
     ],
@@ -875,7 +875,7 @@ export const landingPages: LandingPage[] = [
     seo: {
       title: "Things to Do With Kids in Pickering | Fun Factory Indoor Play",
       description:
-        "Looking for things to do with kids in Pickering? Unlimited indoor play at Fun Factory, toddler zone, café for parents, 50% off Tue & Thu after 3:30 pm.",
+        "Looking for things to do with kids in Pickering? Unlimited indoor play at Fun Factory, toddler zone, café for parents, 50% off Tue & Thu after 3:00 pm.",
       path: "/things-to-do-with-kids-pickering",
       keywords: [
         "things to do with kids Pickering",
@@ -900,7 +900,7 @@ export const landingPages: LandingPage[] = [
       {
         heading: "Save on weekday afternoons",
         paragraphs: [
-          "Every Tuesday and Thursday, drop-in admission is 50% off after 3:30 pm. It is a popular after-school plan for Pickering, Ajax, and Whitby families.",
+          "Every Tuesday and Thursday, drop-in admission is 50% off after 3:00 pm. It is a popular after-school plan for Pickering, Ajax, and Whitby families.",
         ],
       },
       {
