@@ -38,12 +38,22 @@ export function getBookingClickType(href: string): BookingClickType | null {
 }
 
 /** Fire-and-forget. Never blocks navigation. */
-export function trackBookingClick(type: BookingClickType, href: string, location: string) {
+export function trackBookingClick(
+  type: BookingClickType,
+  href: string,
+  location: string,
+  campaign?: Record<string, string>,
+) {
   if (typeof window === "undefined" || typeof window.gtag !== "function") return;
 
   window.gtag("event", bookingClickEvents[type], {
     link_url: href,
     page_path: location,
+    ...(campaign?.utm_source ? { utm_source: campaign.utm_source } : {}),
+    ...(campaign?.utm_medium ? { utm_medium: campaign.utm_medium } : {}),
+    ...(campaign?.utm_campaign ? { utm_campaign: campaign.utm_campaign } : {}),
+    ...(campaign?.utm_content ? { utm_content: campaign.utm_content } : {}),
+    ...(campaign?.utm_term ? { utm_term: campaign.utm_term } : {}),
   });
 
   const sendTo =

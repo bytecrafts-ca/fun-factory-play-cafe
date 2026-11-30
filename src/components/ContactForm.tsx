@@ -4,6 +4,7 @@ import { useState } from "react";
 import { Button } from "@/components/ui/Button";
 import { trackGoogleAdsContactConversion } from "@/lib/google-ads";
 import { partyRoomInfo, partyTimeSlots, siteConfig } from "@/lib/site";
+import { getUtm } from "@/lib/utm";
 
 const fieldLabels: Record<string, string> = {
   name: "Name",
@@ -13,6 +14,11 @@ const fieldLabels: Record<string, string> = {
   "party-date": "Preferred date",
   "time-slot": "Preferred time slot",
   message: "Message",
+  utm_source: "Campaign source",
+  utm_medium: "Campaign medium",
+  utm_campaign: "Campaign name",
+  utm_content: "Campaign content",
+  utm_term: "Campaign term",
 };
 
 function buildMailtoHref(subject: string, data: FormData) {
@@ -36,6 +42,10 @@ export function ContactForm() {
     setStatus("loading");
 
     const data = new FormData(e.currentTarget);
+    const campaign = getUtm();
+    for (const [key, value] of Object.entries(campaign)) {
+      if (value && !data.get(key)) data.append(key, value);
+    }
     const emailSubject = `Website message: ${data.get("subject")}`;
     data.append("_subject", emailSubject);
     data.append("_replyto", data.get("email") as string);

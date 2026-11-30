@@ -9,6 +9,7 @@ import { Header } from "@/components/Header";
 import { JsonLd } from "@/components/JsonLd";
 import { PartyPromoPopup } from "@/components/PartyPromoPopup";
 import { TopBar } from "@/components/TopBar";
+import { UtmCapture } from "@/components/UtmCapture";
 import { createPageMetadata, getGlobalSchemas, pageSeo, seoConfig } from "@/lib/seo";
 import "./globals.css";
 
@@ -65,6 +66,7 @@ export default function RootLayout({
       </head>
       <body className={`${jakarta.variable} pb-[calc(4rem+env(safe-area-inset-bottom))] md:pb-0`}>
         <GoogleAds />
+        <UtmCapture />
         <BookingClickTracker />
         <JsonLd data={getGlobalSchemas()} />
         <TopBar />
