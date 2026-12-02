@@ -1,3 +1,4 @@
+import hoursData from "@/data/hours.json";
 export const siteConfig = {
   name: "Fun Factory Play Café",
   shortName: "Fun Factory",
@@ -112,15 +113,7 @@ const weeklyHoursBeforeSept8: DayHours[] = [
   { day: "Sunday", hours: "9:30 am to 8:30 pm" },
 ];
 
-const weeklyHoursFromSept8: DayHours[] = [
-  { day: "Monday", hours: "9:30 am to 2:00 pm" },
-  { day: "Tuesday", hours: "3:00 pm to 7:30 pm", promo: "50% off admissions after 3:00 pm" },
-  { day: "Wednesday", hours: "Closed", closed: true },
-  { day: "Thursday", hours: "12:00 pm to 7:30 pm", promo: "50% off admissions after 3:00 pm" },
-  { day: "Friday", hours: "9:30 am to 8:30 pm" },
-  { day: "Saturday", hours: "9:30 am to 8:30 pm" },
-  { day: "Sunday", hours: "9:30 am to 8:30 pm" },
-];
+const weeklyHoursFromSept8: DayHours[] = hoursData.weekly as DayHours[];
 
 /** @deprecated Use getWeeklyHours() — kept for imports that need the Sept 8+ schedule */
 export const hours = weeklyHoursFromSept8;
@@ -145,29 +138,7 @@ export const hoursDisclaimer =
   "Hours are subject to change due to private events and holidays.";
 
 /** One-off date overrides — checked before the regular weekly schedule. Show only the current month until Zak sends the next set. */
-export const specialHours: SpecialHours[] = [
-  { date: "2026-07-29", hours: "12:00 pm to 8:00 pm" },
-  { date: "2026-08-03", hours: "9:30 am to 7:30 pm" },
-  { date: "2026-08-15", hours: "9:30 am to 2:30 pm, 5:30 pm to 8:30 pm" },
-  { date: "2026-08-23", hours: "9:30 am to 1:00 pm" },
-  { date: "2026-08-24", hours: "12:00 pm to 8:00 pm" },
-  { date: "2026-08-25", hours: "12:00 pm to 8:30 pm" },
-  { date: "2026-08-31", hours: "12:00 pm to 7:30 pm" },
-  { date: "2026-09-14", hours: "9:30 am to 8:30 pm" },
-  { date: "2026-09-07", hours: "Closed", closed: true, label: "Labour Day" },
-  { date: "2026-10-12", hours: "9:30 am to 5:00 pm", label: "Thanksgiving" },
-  { date: "2026-10-23", hours: "9:30 am to 1:30 pm, 4:00 pm to 8:30 pm" },
-  { date: "2026-10-24", hours: "12:30 pm to 8:30 pm" },
-  { date: "2026-10-26", hours: "9:30 am to 6:30 pm" },
-  { date: "2026-11-01", hours: "9:30 am to 1:30 pm, 4:00 pm to 8:30 pm" },
-  { date: "2026-11-13", hours: "9:30 am to 4:00 pm" },
-  { date: "2026-11-22", hours: "9:30 am to 1:30 pm, 4:30 pm to 8:30 pm" },
-  { date: "2026-12-11", hours: "9:30 am to 12:30 pm, 4:00 pm to 8:30 pm" },
-  { date: "2026-12-16", hours: "4:00 pm to 8:00 pm" },
-  { date: "2026-12-18", hours: "9:30 am to 4:00 pm" },
-  { date: "2026-12-20", hours: "9:30 am to 12:30 pm, 2:45 pm to 8:30 pm" },
-  { date: "2026-12-28", hours: "9:30 am to 5:00 pm" },
-];
+export const specialHours: SpecialHours[] = hoursData.specialHours as SpecialHours[];
 
 export const admissions = [
   { ageGroup: "Under 1 Year Old", price: "$5.00 (free with paying sibling)" },
