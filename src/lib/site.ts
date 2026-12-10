@@ -289,24 +289,12 @@ export const partyExtras = {
   additionalAdult: "Additional adults $4.99 each",
 } as const;
 
-export const partyRoomInfo = {
-  smallRoom: "Small room: Fun Party and Active Fun Party time slots",
-  largeRoom: "Large room: Supreme Fun Party and Extreme Fun Party time slots",
-} as const;
+/** Both party rooms share these times starting March 1, 2027. */
+export const PARTY_UNIFIED_TIMES_START = "2027-03-01";
 
-export const partyTimeSlots = {
-  smallRoom: [
-    "9:30 AM to 12:00 PM",
-    "12:15 PM to 2:45 PM",
-    "3:00 PM to 5:30 PM",
-    "5:45 PM to 8:15 PM",
-  ],
-  largeRoom: [
-    "10:00 AM to 12:30 PM",
-    "12:45 PM to 3:15 PM",
-    "3:30 PM to 6:00 PM",
-    "6:15 PM to 8:45 PM",
-  ],
+export const partyRoomInfo = {
+  smallRoom: "Small Party Room: Fun Party and Active Fun Party",
+  largeRoom: "Large Party Room: Supreme Fun Party and Extreme Fun Party",
 } as const;
 
 export type PartyTimelineSlot = {
@@ -328,6 +316,81 @@ export type PartyRoomTimeline = {
   slots: readonly PartyTimelineSlot[];
 };
 
+/** Shared 4 daily slots used by both rooms from March 1, 2027. */
+export const unifiedPartySlots: readonly PartyTimelineSlot[] = [
+  {
+    slot: "SLOT 1",
+    timeRange: "9:30 am to 12:00 pm",
+    begins: "9:30 am",
+    pizza: "11:15 am",
+    cake: "11:45 am",
+    ends: "12:00 pm",
+  },
+  {
+    slot: "SLOT 2",
+    timeRange: "12:15 pm to 2:45 pm",
+    begins: "12:15 pm",
+    pizza: "1:00 pm",
+    cake: "1:30 pm",
+    ends: "2:45 pm",
+  },
+  {
+    slot: "SLOT 3",
+    timeRange: "3:00 pm to 5:30 pm",
+    begins: "3:00 pm",
+    pizza: "4:00 pm",
+    cake: "4:30 pm",
+    ends: "5:30 pm",
+  },
+  {
+    slot: "SLOT 4",
+    timeRange: "5:45 pm to 8:15 pm",
+    begins: "5:45 pm",
+    pizza: "6:30 pm",
+    cake: "7:00 pm",
+    ends: "8:15 pm",
+  },
+] as const;
+
+const legacyLargePartySlots: readonly PartyTimelineSlot[] = [
+  {
+    slot: "SLOT 1",
+    timeRange: "10:00 am to 12:30 pm",
+    begins: "10:00 am",
+    pizza: "11:15 am",
+    cake: "11:45 am",
+    ends: "12:30 pm",
+  },
+  {
+    slot: "SLOT 2",
+    timeRange: "12:45 pm to 3:15 pm",
+    begins: "12:45 pm",
+    pizza: "1:30 pm",
+    cake: "2:00 pm",
+    ends: "3:15 pm",
+  },
+  {
+    slot: "SLOT 3",
+    timeRange: "3:30 pm to 6:00 pm",
+    begins: "3:30 pm",
+    pizza: "4:30 pm",
+    cake: "5:00 pm",
+    ends: "6:00 pm",
+  },
+  {
+    slot: "SLOT 4",
+    timeRange: "6:15 pm to 8:45 pm",
+    begins: "6:15 pm",
+    pizza: "7:00 pm",
+    cake: "7:30 pm",
+    ends: "8:45 pm",
+  },
+] as const;
+
+export function usesUnifiedPartyTimes(now = new Date()): boolean {
+  return getTorontoCalendarDate(now) >= PARTY_UNIFIED_TIMES_START;
+}
+
 export const partyTimelines: readonly PartyRoomTimeline[] = [
   {
     id: "small",
@@ -335,41 +398,8 @@ export const partyTimelines: readonly PartyRoomTimeline[] = [
     packageNames: "Fun Party ($399) & Active Fun Party ($499)",
     capacityText: "10 to 15 children",
     description:
-      "Used for Fun Party (10 kids, 10 adults) and Active Fun Party (15 kids, 15 adults). 2.5 hours total time in the room.",
-    slots: [
-      {
-        slot: "SLOT 1",
-        timeRange: "9:30 am to 12:00 pm",
-        begins: "9:30 am",
-        pizza: "11:15 am",
-        cake: "11:45 am",
-        ends: "12:00 pm",
-      },
-      {
-        slot: "SLOT 2",
-        timeRange: "12:15 pm to 2:45 pm",
-        begins: "12:15 pm",
-        pizza: "1:00 pm",
-        cake: "1:30 pm",
-        ends: "2:45 pm",
-      },
-      {
-        slot: "SLOT 3",
-        timeRange: "3:00 pm to 5:30 pm",
-        begins: "3:00 pm",
-        pizza: "4:00 pm",
-        cake: "4:30 pm",
-        ends: "5:30 pm",
-      },
-      {
-        slot: "SLOT 4",
-        timeRange: "5:45 pm to 8:15 pm",
-        begins: "5:45 pm",
-        pizza: "6:30 pm",
-        cake: "7:00 pm",
-        ends: "8:15 pm",
-      },
-    ],
+      "Fun Party (10 kids, 10 adults) and Active Fun Party (15 kids, 15 adults) use the Small Party Room.",
+    slots: unifiedPartySlots,
   },
   {
     id: "large",
@@ -377,45 +407,56 @@ export const partyTimelines: readonly PartyRoomTimeline[] = [
     packageNames: "Supreme Fun Party ($599) & Extreme Fun Party ($699)",
     capacityText: "20 to 30 children",
     description:
-      "Used for Supreme Fun Party (20 kids, 20 adults) and Extreme Fun Party (30 kids, 30 adults). 2.5 hours total time in the room.",
-    slots: [
-      {
-        slot: "SLOT 1",
-        timeRange: "10:00 am to 12:30 pm",
-        begins: "10:00 am",
-        pizza: "11:15 am",
-        cake: "11:45 am",
-        ends: "12:30 pm",
-      },
-      {
-        slot: "SLOT 2",
-        timeRange: "12:45 pm to 3:15 pm",
-        begins: "12:45 pm",
-        pizza: "1:30 pm",
-        cake: "2:00 pm",
-        ends: "3:15 pm",
-      },
-      {
-        slot: "SLOT 3",
-        timeRange: "3:30 pm to 6:00 pm",
-        begins: "3:30 pm",
-        pizza: "4:30 pm",
-        cake: "5:00 pm",
-        ends: "6:00 pm",
-      },
-      {
-        slot: "SLOT 4",
-        timeRange: "6:15 pm to 8:45 pm",
-        begins: "6:15 pm",
-        pizza: "7:00 pm",
-        cake: "7:30 pm",
-        ends: "8:45 pm",
-      },
-    ],
+      "Supreme Fun Party (20 kids, 20 adults) and Extreme Fun Party (30 kids, 30 adults) use the Large Party Room.",
+    slots: unifiedPartySlots,
   },
 ] as const;
 
+/** Contact form and timelines: same 4 slots for both rooms once unified times start. */
+export function getPartyTimeSlots(now = new Date()) {
+  const formatSlot = (slot: PartyTimelineSlot) =>
+    `${slot.begins.replace("am", "AM").replace("pm", "PM")} to ${slot.ends.replace("am", "AM").replace("pm", "PM")}`;
+
+  if (usesUnifiedPartyTimes(now)) {
+    const slots = unifiedPartySlots.map(formatSlot);
+    return { smallRoom: slots, largeRoom: slots };
+  }
+
+  return {
+    smallRoom: unifiedPartySlots.map(formatSlot),
+    largeRoom: legacyLargePartySlots.map(formatSlot),
+  };
+}
+
+/** @deprecated Prefer getPartyTimeSlots(). Kept for any older imports. */
+export const partyTimeSlots = {
+  get smallRoom() {
+    return getPartyTimeSlots().smallRoom;
+  },
+  get largeRoom() {
+    return getPartyTimeSlots().largeRoom;
+  },
+};
+
+export function getPartyTimelines(now = new Date()): readonly PartyRoomTimeline[] {
+  if (usesUnifiedPartyTimes(now)) {
+    return partyTimelines;
+  }
+
+  return [
+    partyTimelines[0],
+    {
+      ...partyTimelines[1],
+      slots: legacyLargePartySlots,
+    },
+  ];
+}
+
 export const partyTimelineNotes = {
+  durationRule:
+    "Each booking includes 2 hours of private room use, plus 15 minutes for setup before and 15 minutes for cleanup after.",
+  packageRooms:
+    "Fun Party and Active Fun Party use the Small Party Room. Supreme Fun Party and Extreme Fun Party use the Large Party Room.",
   pizzaRule:
     "Pizza is served 30 minutes after the party starts, except for morning parties where pizza is served at 11:15 am. Cake is served 30 minutes after pizza.",
   vacateRoomBody:

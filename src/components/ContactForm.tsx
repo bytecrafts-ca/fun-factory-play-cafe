@@ -3,7 +3,7 @@
 import { useState } from "react";
 import { Button } from "@/components/ui/Button";
 import { trackGoogleAdsContactConversion } from "@/lib/google-ads";
-import { partyRoomInfo, partyTimeSlots, siteConfig } from "@/lib/site";
+import { getPartyTimeSlots, partyRoomInfo, siteConfig } from "@/lib/site";
 import { getUtm } from "@/lib/utm";
 
 const fieldLabels: Record<string, string> = {
@@ -161,16 +161,16 @@ export function ContactForm() {
             </label>
             <select id="time-slot" name="time-slot" required className={inputClass}>
               <option value="">Select a time slot</option>
-              <optgroup label="Small room">
-                {partyTimeSlots.smallRoom.map((slot) => (
-                  <option key={slot} value={`Small room: ${slot}`}>
+              <optgroup label="Fun / Active Fun (Small Party Room)">
+                {getPartyTimeSlots().smallRoom.map((slot) => (
+                  <option key={`small-${slot}`} value={`Small Party Room: ${slot}`}>
                     {slot}
                   </option>
                 ))}
               </optgroup>
-              <optgroup label="Large room">
-                {partyTimeSlots.largeRoom.map((slot) => (
-                  <option key={slot} value={`Large room: ${slot}`}>
+              <optgroup label="Supreme / Extreme Fun (Large Party Room)">
+                {getPartyTimeSlots().largeRoom.map((slot) => (
+                  <option key={`large-${slot}`} value={`Large Party Room: ${slot}`}>
                     {slot}
                   </option>
                 ))}

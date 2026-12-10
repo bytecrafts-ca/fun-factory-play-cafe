@@ -4,9 +4,12 @@ import { useState } from "react";
 import { Button } from "@/components/ui/Button";
 import {
   getPartyBookingUrl,
+  getPartyTimelines,
   partyTimelineNotes,
-  partyTimelines,
+  PARTY_UNIFIED_TIMES_START,
+  usesUnifiedPartyTimes,
   type PartyRoomTimeline,
+  type PartyTimelineSlot,
 } from "@/lib/site";
 
 /** Pastel brand colors matching Fun Factory logo palette */
@@ -45,71 +48,19 @@ const rowStyles = [
   },
 ];
 
-export function PartyTimelines() {
-  const [selectedRoomId, setSelectedRoomId] = useState<"small" | "large">("small");
-
-  const currentRoom: PartyRoomTimeline =
-    partyTimelines.find((room) => room.id === selectedRoomId) ?? partyTimelines[0];
-
+function SlotTable({
+  title,
+  slots,
+}: {
+  title: string;
+  slots: readonly PartyTimelineSlot[];
+}) {
   return (
-    <div className="mx-auto max-w-5xl">
-      <div className="text-center">
-        <span className="inline-block rounded-full bg-lavender/40 px-3.5 py-1 text-xs font-bold uppercase tracking-wider text-charcoal">
-          Room Schedules
-        </span>
-        <h2 className="mt-3 text-2xl font-extrabold text-charcoal sm:text-3xl lg:text-4xl">
-          Party Timelines
-        </h2>
-        <p className="mx-auto mt-3 max-w-2xl text-sm leading-relaxed text-muted sm:text-base">
-          Every party package includes 2.5 hours in a private party room. Here is the exact schedule
-          for each slot so you know when food, cake, and playtime happen.
-        </p>
-      </div>
-
-      <div className="mt-8 flex justify-center">
-        <div
-          role="tablist"
-          aria-label="Party Rooms"
-          className="inline-flex rounded-full border border-peach/70 bg-cream p-1.5"
-        >
-          {partyTimelines.map((room) => {
-            const active = room.id === selectedRoomId;
-            return (
-              <button
-                key={room.id}
-                type="button"
-                role="tab"
-                aria-selected={active}
-                onClick={() => setSelectedRoomId(room.id)}
-                className={`rounded-full px-4 py-2 text-xs font-bold transition sm:px-6 sm:text-sm ${
-                  active
-                    ? "bg-charcoal text-white"
-                    : "text-charcoal/80 hover:bg-peach/30 hover:text-charcoal"
-                }`}
-              >
-                {room.roomName}
-              </button>
-            );
-          })}
-        </div>
-      </div>
-
-      <div className="mt-5 rounded-2xl border border-peach/50 bg-peach/15 px-5 py-4 text-center">
-        <p className="text-sm font-semibold text-charcoal sm:text-base">
-          <span className="font-extrabold">{currentRoom.roomName}:</span> {currentRoom.packageNames}
-        </p>
-        <p className="mt-1 text-xs text-muted sm:text-sm">
-          {currentRoom.capacityText} · 2.5 hours in room · 4 available time slots daily
-        </p>
-      </div>
-
-      {/* Desktop / Tablet Timeline Table */}
+    <>
       <div className="mt-8 hidden md:block">
         <div className="overflow-hidden rounded-2xl border border-charcoal/10 bg-white shadow-sm">
           <div className="border-b border-charcoal/10 bg-gradient-to-r from-lavender/30 via-cream to-peach/30 px-6 py-3.5 text-center">
-            <h3 className="text-sm font-extrabold uppercase tracking-wider text-charcoal">
-              {currentRoom.roomName.toUpperCase()} · 4 DAILY TIME SLOTS
-            </h3>
+            <h3 className="text-sm font-extrabold uppercase tracking-wider text-charcoal">{title}</h3>
           </div>
 
           <div className="overflow-x-auto">
@@ -134,7 +85,7 @@ export function PartyTimelines() {
                 </tr>
               </thead>
               <tbody>
-                {currentRoom.slots.map((item, index) => {
+                {slots.map((item, index) => {
                   const style = rowStyles[index % rowStyles.length];
                   return (
                     <tr
@@ -150,7 +101,7 @@ export function PartyTimelines() {
                         <p className="mt-1 text-sm font-bold tracking-tight text-charcoal">
                           {item.timeRange}
                         </p>
-                        <p className={`text-[11px] ${style.muted}`}>2.5 hours total</p>
+                        <p className={`text-[11px] ${style.muted}`}>2 hours private + 15 min setup/cleanup</p>
                       </td>
 
                       <td className={`border-r ${style.cellBorder} px-4 py-4.5 text-center`}>
@@ -177,9 +128,8 @@ export function PartyTimelines() {
         </div>
       </div>
 
-      {/* Mobile Card Timeline View */}
       <div className="mt-6 space-y-3.5 md:hidden">
-        {currentRoom.slots.map((item, index) => {
+        {slots.map((item, index) => {
           const style = rowStyles[index % rowStyles.length];
           return (
             <div
@@ -228,15 +178,115 @@ export function PartyTimelines() {
           );
         })}
       </div>
+    </>
+  );
+}
+
+export function PartyTimelines() {
+  const unified = usesUnifiedPartyTimes();
+  const timelines = getPartyTimelines();
+  const [selectedRoomId, setSelectedRoomId] = useState<"small" | "large">("small");
+  const currentRoom: PartyRoomTimeline =
+    timelines.find((room) => room.id === selectedRoomId) ?? timelines[0];
+
+  return (
+    <div className="mx-auto max-w-5xl">
+      <div className="text-center">
+        <span className="inline-block rounded-full bg-lavender/40 px-3.5 py-1 text-xs font-bold uppercase tracking-wider text-charcoal">
+          Room Schedules
+        </span>
+        <h2 className="mt-3 text-2xl font-extrabold text-charcoal sm:text-3xl lg:text-4xl">
+          Party Timelines
+        </h2>
+        <p className="mx-auto mt-3 max-w-2xl text-sm leading-relaxed text-muted sm:text-base">
+          {partyTimelineNotes.durationRule} Use the schedule below for pizza, cake, and end times.
+        </p>
+      </div>
+
+      <div className="mt-6 rounded-2xl border border-peach/50 bg-peach/15 px-5 py-4 text-center">
+        <p className="text-sm font-semibold text-charcoal sm:text-base">
+          {partyTimelineNotes.packageRooms}
+        </p>
+        <p className="mt-1 text-xs text-muted sm:text-sm">
+          {unified
+            ? "Both rooms share the same 4 daily time slots."
+            : `Until ${PARTY_UNIFIED_TIMES_START}, Large Party Room slots start a little later. Starting that date, both rooms use the same times.`}
+        </p>
+      </div>
+
+      {unified ? (
+        <SlotTable title="PARTY ROOM TIMES · 4 DAILY TIME SLOTS" slots={timelines[0].slots} />
+      ) : (
+        <>
+          <div className="mt-8 flex justify-center">
+            <div
+              role="tablist"
+              aria-label="Party Rooms"
+              className="inline-flex rounded-full border border-peach/70 bg-cream p-1.5"
+            >
+              {timelines.map((room) => {
+                const active = room.id === selectedRoomId;
+                return (
+                  <button
+                    key={room.id}
+                    type="button"
+                    role="tab"
+                    aria-selected={active}
+                    onClick={() => setSelectedRoomId(room.id)}
+                    className={`rounded-full px-4 py-2 text-xs font-bold transition sm:px-6 sm:text-sm ${
+                      active
+                        ? "bg-charcoal text-white"
+                        : "text-charcoal/80 hover:bg-peach/30 hover:text-charcoal"
+                    }`}
+                  >
+                    {room.roomName}
+                  </button>
+                );
+              })}
+            </div>
+          </div>
+
+          <div className="mt-5 rounded-2xl border border-lavender/40 bg-lavender/10 px-5 py-4 text-center">
+            <p className="text-sm font-semibold text-charcoal sm:text-base">
+              <span className="font-extrabold">{currentRoom.roomName}:</span> {currentRoom.packageNames}
+            </p>
+            <p className="mt-1 text-xs text-muted sm:text-sm">
+              {currentRoom.capacityText} · 4 available time slots daily
+            </p>
+          </div>
+
+          <SlotTable
+            title={`${currentRoom.roomName.toUpperCase()} · 4 DAILY TIME SLOTS`}
+            slots={currentRoom.slots}
+          />
+        </>
+      )}
 
       <div className="mt-8 space-y-3 rounded-2xl border border-charcoal/15 bg-white p-5 sm:p-6">
         <div className="flex items-start gap-3">
+          <span className="mt-0.5 inline-flex h-5 w-5 shrink-0 items-center justify-center rounded-full bg-sky text-xs font-bold text-charcoal">
+            1
+          </span>
+          <p className="text-xs leading-relaxed text-charcoal sm:text-sm">
+            <strong className="font-bold">Rooms &amp; packages:</strong> {partyTimelineNotes.packageRooms}
+          </p>
+        </div>
+
+        <div className="flex items-start gap-3 border-t border-border pt-3">
+          <span className="mt-0.5 inline-flex h-5 w-5 shrink-0 items-center justify-center rounded-full bg-mint text-xs font-bold text-charcoal">
+            2
+          </span>
+          <p className="text-xs leading-relaxed text-charcoal sm:text-sm">
+            <strong className="font-bold">Booking length:</strong> {partyTimelineNotes.durationRule}
+          </p>
+        </div>
+
+        <div className="flex items-start gap-3 border-t border-border pt-3">
           <span className="mt-0.5 inline-flex h-5 w-5 shrink-0 items-center justify-center rounded-full bg-peach text-xs font-bold text-charcoal">
             i
           </span>
           <p className="text-xs leading-relaxed text-charcoal sm:text-sm">
-            <strong className="font-bold">Pizza &amp; Cake Timing:</strong>{" "}
-            {partyTimelineNotes.pizzaRule}
+            <strong className="font-bold">Pizza &amp; Cake Timing:</strong> {partyTimelineNotes.pizzaRule}
           </p>
         </div>
 
@@ -245,8 +295,7 @@ export function PartyTimelines() {
             !
           </span>
           <p className="text-xs leading-relaxed text-charcoal sm:text-sm">
-            <strong className="font-bold">Please Note:</strong>{" "}
-            {partyTimelineNotes.vacateRoomBody}
+            <strong className="font-bold">Please Note:</strong> {partyTimelineNotes.vacateRoomBody}
           </p>
         </div>
 
@@ -255,8 +304,7 @@ export function PartyTimelines() {
             +
           </span>
           <p className="text-xs leading-relaxed text-charcoal sm:text-sm">
-            <strong className="font-bold">Pancake Parties:</strong>{" "}
-            {partyTimelineNotes.pancakeParties}
+            <strong className="font-bold">Pancake Parties:</strong> {partyTimelineNotes.pancakeParties}
           </p>
         </div>
 
