@@ -976,10 +976,28 @@ export function formatSpecialHoursDate(dateStr: string, label?: string): string 
   return label ? `${formatted} (${label})` : formatted;
 }
 
+/** Special hours further than this only stay in admin until they enter the public window. */
+export const PUBLIC_SPECIAL_HOURS_DAYS = 14;
+
+export function getPublicSpecialHoursCutoff(now = new Date()): string {
+  return addTorontoDays(getTorontoCalendarDate(now), PUBLIC_SPECIAL_HOURS_DAYS);
+}
+
+/**
+ * Public list only. Admin can save specials 3 to 4 weeks out, but the website only
+ * shows dates from today through the next 2 weeks. Farther dates auto-appear once
+ * they enter that window.
+ */
 export function getUpcomingSpecialHours(now = new Date()): SpecialHours[] {
   const today = getTorontoCalendarDate(now);
+  const cutoff = getPublicSpecialHoursCutoff(now);
   return specialHours
-    .filter((entry) => entry.date >= today && (!entry.closed || entry.label))
+    .filter(
+      (entry) =>
+        entry.date >= today &&
+        entry.date <= cutoff &&
+        (!entry.closed || entry.label),
+    )
     .sort((a, b) => a.date.localeCompare(b.date));
 }
 

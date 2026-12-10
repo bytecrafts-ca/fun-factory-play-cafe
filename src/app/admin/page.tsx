@@ -3,7 +3,11 @@ import { cookies } from "next/headers";
 import { Button } from "@/components/ui/Button";
 import { ADMIN_COOKIE, isValidAdminSession } from "@/lib/admin-auth";
 import { DAY_NAMES, parseHoursText, type HoursFile } from "@/lib/hours-admin";
-import { getTorontoCalendarDate } from "@/lib/site";
+import {
+  getPublicSpecialHoursCutoff,
+  getTorontoCalendarDate,
+  PUBLIC_SPECIAL_HOURS_DAYS,
+} from "@/lib/site";
 import hoursData from "@/data/hours.json";
 import { loginAdmin, logoutAdmin, saveHours } from "./actions";
 
@@ -18,7 +22,8 @@ const inputClass =
   "mt-1 w-full rounded-[var(--radius-btn)] border border-peach/60 bg-white px-3 py-2 text-charcoal focus:border-sky focus:outline-none focus:ring-2 focus:ring-sky/30";
 const labelClass = "block text-xs font-semibold uppercase tracking-wide text-muted";
 
-const EXTRA_SPECIAL_ROWS = 3;
+/** Blank rows so Zak/Bob can schedule about 3 to 4 weeks of specials at once. */
+const EXTRA_SPECIAL_ROWS = 12;
 
 function LoginForm({ error }: { error?: string }) {
   return (
@@ -47,9 +52,11 @@ function LoginForm({ error }: { error?: string }) {
 function HoursEditor({ saved, error }: { saved?: boolean; error?: string }) {
   const data = hoursData as HoursFile;
   const today = getTorontoCalendarDate();
+  const publicCutoff = getPublicSpecialHoursCutoff();
   const upcoming = data.specialHours
     .filter((entry) => entry.date >= today)
     .sort((a, b) => a.date.localeCompare(b.date));
+  const scheduledLater = upcoming.filter((entry) => entry.date > publicCutoff).length;
 
   const specialRows: Array<{
     date: string;
@@ -83,6 +90,18 @@ function HoursEditor({ saved, error }: { saved?: boolean; error?: string }) {
             Sign out
           </Button>
         </form>
+      </div>
+
+      <div className="rounded-lg border border-sky/40 bg-sky/10 p-4 text-sm text-charcoal">
+        <p className="font-semibold">2-week public window</p>
+        <p className="mt-1 text-muted">
+          You can post special hours for the next 3 to 4 weeks here. The website only shows the next{" "}
+          {PUBLIC_SPECIAL_HOURS_DAYS} days (through {publicCutoff}). Dates further out stay saved and
+          appear automatically once they enter that window.
+          {scheduledLater > 0
+            ? ` ${scheduledLater} saved ${scheduledLater === 1 ? "date is" : "dates are"} waiting to go public.`
+            : ""}
+        </p>
       </div>
 
       {saved && (
@@ -134,16 +153,29 @@ function HoursEditor({ saved, error }: { saved?: boolean; error?: string }) {
         <section className="card space-y-4 p-6">
           <h2 className="text-lg font-bold text-charcoal">Special hours (holidays and changes)</h2>
           <p className="text-sm text-muted">
-            Add a date, then hours or Closed. To remove a date, clear the date field. Past dates are kept automatically.
+            Add a date, then hours or Closed. Post 3 to 4 weeks ahead if you want. The public site only shows the next{" "}
+            {PUBLIC_SPECIAL_HOURS_DAYS} days. To remove a date, clear the date field. Past dates are kept automatically.
             Use a second range only for split days like 9:30 to 12:30 and 4:00 to 8:30.
           </p>
           <input type="hidden" name="specialCount" value={specialRows.length} />
           <div className="space-y-4">
-            {specialRows.map((row, i) => (
+            {specialRows.map((row, i) => {
+              const visibility =
+                row.date && row.date >= today
+                  ? row.date <= publicCutoff
+                    ? "On website now"
+                    : "Saved. Shows when inside the 2-week window"
+                  : null;
+              return (
               <div key={`${row.date}-${i}`} className="grid gap-3 rounded-lg border border-peach/40 p-4 sm:grid-cols-6">
                 <div className="sm:col-span-2">
                   <label htmlFor={`special-${i}-date`} className={labelClass}>Date</label>
                   <input id={`special-${i}-date`} name={`special.${i}.date`} type="date" defaultValue={row.date} className={inputClass} />
+                  {visibility && (
+                    <p className={`mt-1 text-xs font-medium ${row.date <= publicCutoff ? "text-emerald-700" : "text-muted"}`}>
+                      {visibility}
+                    </p>
+                  )}
                 </div>
                 <div className="sm:col-span-2">
                   <label htmlFor={`special-${i}-label`} className={labelClass}>Label (optional)</label>
@@ -170,7 +202,8 @@ function HoursEditor({ saved, error }: { saved?: boolean; error?: string }) {
                   <input id={`special-${i}-close2`} name={`special.${i}.close2`} type="time" defaultValue={row.ranges[1]?.close ?? ""} className={inputClass} />
                 </div>
               </div>
-            ))}
+              );
+            })}
           </div>
         </section>
 
