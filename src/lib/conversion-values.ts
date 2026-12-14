@@ -1,34 +1,34 @@
 /**
  * Default CAD values for Google Ads / GA4 conversions.
- * These are business estimates so ROAS is not stuck at $1 page views.
+ * Conservative estimates a professional Ads manager would use for ROAS.
  *
  * Primary (optimize / ROAS): party booked, contact lead, phone lead
  * Secondary (observe): booking clicks, tickets, membership, gift card
  */
 export const conversionValues = {
-  /** Confirmed party booking (thank-you?booked=1). Between Fun ($399) and Active ($499). */
+  /** Confirmed party booking (thank-you?booked=1). Near Active Fun package. */
   partyPurchase: 499,
 
-  /** Website contact form submit or party inquiry. */
-  contactLead: 75,
+  /** Website contact form / party inquiry lead. */
+  contactLead: 45,
 
   /** Phone tap / click-to-call from the site. */
-  phoneLead: 60,
+  phoneLead: 30,
 
   /** Email / Instagram tap (weaker than phone). */
-  softContact: 25,
+  softContact: 15,
 
-  /** Click through to Ovatu party booking. */
-  partyBookingClick: 90,
+  /** Click through to Ovatu party booking (intent, not booked). */
+  partyBookingClick: 40,
 
   /** Click through to drop-in tickets / timetable. */
-  ticketClick: 20,
+  ticketClick: 15,
 
   /** Membership / pass click. */
-  membershipClick: 45,
+  membershipClick: 25,
 
   /** Gift card click. */
-  giftCardClick: 40,
+  giftCardClick: 20,
 } as const;
 
 export type ConversionValueKey = keyof typeof conversionValues;
