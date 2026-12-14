@@ -5,7 +5,7 @@ export const siteConfig = {
   welcomeText:
     "A destination where children can play, climb, and explore in a safe indoor environment. Featuring a cozy café serving fresh coffee, drinks, and delicious snacks for the entire family.",
   partyIncludeText: [
-    "All parties include 2.5 hours in a private room.",
+    "All parties include 2 hours in a private room, plus 15 minutes setup and cleanup.",
     "Playtime, pizza, cake, juice, water, and coffee/tea for adults.",
     "E-vites, party host, and more!",
   ],
@@ -289,8 +289,8 @@ export const partyExtras = {
   additionalAdult: "Additional adults $4.99 each",
 } as const;
 
-/** Both party rooms share these times starting March 1, 2027. */
-export const PARTY_UNIFIED_TIMES_START = "2027-03-01";
+/** Both party rooms share the same 5 daily slots from this date. */
+export const PARTY_UNIFIED_TIMES_START = "2026-12-14";
 
 export const partyRoomInfo = {
   smallRoom: "Small Party Room: Fun Party and Active Fun Party",
@@ -304,6 +304,8 @@ export type PartyTimelineSlot = {
   pizza: string;
   cake: string;
   ends: string;
+  setup?: string;
+  cleanup?: string;
   note?: string;
 };
 
@@ -316,42 +318,61 @@ export type PartyRoomTimeline = {
   slots: readonly PartyTimelineSlot[];
 };
 
-/** Shared 4 daily slots used by both rooms from March 1, 2027. */
+/** Shared 5 daily slots for both rooms (2 hr party + 15 min setup/cleanup). */
 export const unifiedPartySlots: readonly PartyTimelineSlot[] = [
   {
     slot: "SLOT 1",
-    timeRange: "9:30 am to 12:00 pm",
+    timeRange: "9:30 am to 11:30 am",
     begins: "9:30 am",
-    pizza: "11:15 am",
-    cake: "11:45 am",
-    ends: "12:00 pm",
+    setup: "9:15 am to 9:30 am",
+    pizza: "10:30 am",
+    cake: "11:00 am",
+    ends: "11:30 am",
+    cleanup: "11:30 am to 11:45 am",
   },
   {
     slot: "SLOT 2",
-    timeRange: "12:15 pm to 2:45 pm",
-    begins: "12:15 pm",
+    timeRange: "12:00 pm to 2:00 pm",
+    begins: "12:00 pm",
+    setup: "11:45 am to 12:00 pm",
     pizza: "1:00 pm",
     cake: "1:30 pm",
-    ends: "2:45 pm",
+    ends: "2:00 pm",
+    cleanup: "2:00 pm to 2:15 pm",
   },
   {
     slot: "SLOT 3",
-    timeRange: "3:00 pm to 5:30 pm",
-    begins: "3:00 pm",
-    pizza: "4:00 pm",
-    cake: "4:30 pm",
-    ends: "5:30 pm",
+    timeRange: "2:30 pm to 4:30 pm",
+    begins: "2:30 pm",
+    setup: "2:15 pm to 2:30 pm",
+    pizza: "3:30 pm",
+    cake: "4:00 pm",
+    ends: "4:30 pm",
+    cleanup: "4:30 pm to 4:45 pm",
   },
   {
     slot: "SLOT 4",
-    timeRange: "5:45 pm to 8:15 pm",
-    begins: "5:45 pm",
-    pizza: "6:30 pm",
-    cake: "7:00 pm",
-    ends: "8:15 pm",
+    timeRange: "5:00 pm to 7:00 pm",
+    begins: "5:00 pm",
+    setup: "4:45 pm to 5:00 pm",
+    pizza: "6:00 pm",
+    cake: "6:30 pm",
+    ends: "7:00 pm",
+    cleanup: "7:00 pm to 7:15 pm",
+  },
+  {
+    slot: "SLOT 5",
+    timeRange: "7:30 pm to 9:30 pm",
+    begins: "7:30 pm",
+    setup: "7:15 pm to 7:30 pm",
+    pizza: "8:30 pm",
+    cake: "9:00 pm",
+    ends: "9:30 pm",
+    cleanup: "9:30 pm to 9:45 pm",
   },
 ] as const;
 
+/** Pre-unification large-room times (kept for historical reference only). */
 const legacyLargePartySlots: readonly PartyTimelineSlot[] = [
   {
     slot: "SLOT 1",
@@ -458,7 +479,7 @@ export const partyTimelineNotes = {
   packageRooms:
     "Fun Party and Active Fun Party use the Small Party Room. Supreme Fun Party and Extreme Fun Party use the Large Party Room.",
   pizzaRule:
-    "Pizza is served 30 minutes after the party starts, except for morning parties where pizza is served at 11:15 am. Cake is served 30 minutes after pizza.",
+    "Pizza is usually served about 1 hour after the party starts. Cake is served 30 minutes after pizza. Exact times are on the schedule below.",
   vacateRoomBody:
     "The party room must be vacated at the designated end time. After the party is over, all guests including the host must exit the party room. No exceptions.",
   depositBold: "Non-refundable deposit of $100 + HST",

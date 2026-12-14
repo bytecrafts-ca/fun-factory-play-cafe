@@ -70,7 +70,7 @@ function getPartyPageFaqs(partyBookingUrl: string): FaqItem[] {
         {
           type: "text",
           value:
-            "Every party package is 2.5 hours and includes a private party room, playtime, food, and a party host.",
+            "Every party package is 2 hours in a private room (plus setup and cleanup) and includes playtime, food, and a party host.",
         },
       ],
     },

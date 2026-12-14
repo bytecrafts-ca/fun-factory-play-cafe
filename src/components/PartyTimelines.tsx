@@ -46,6 +46,14 @@ const rowStyles = [
     muted: "text-charcoal/70",
     pill: "bg-white/50",
   },
+  {
+    bg: "bg-lavender",
+    border: "border-lavender/60",
+    badgeBg: "bg-white/70 text-charcoal",
+    cellBorder: "border-charcoal/10",
+    muted: "text-charcoal/70",
+    pill: "bg-white/50",
+  },
 ];
 
 function SlotTable({
@@ -209,13 +217,13 @@ export function PartyTimelines() {
         </p>
         <p className="mt-1 text-xs text-muted sm:text-sm">
           {unified
-            ? "Both rooms share the same 4 daily time slots."
+            ? "Both rooms share the same 5 daily time slots."
             : `Until ${PARTY_UNIFIED_TIMES_START}, Large Party Room slots start a little later. Starting that date, both rooms use the same times.`}
         </p>
       </div>
 
       {unified ? (
-        <SlotTable title="PARTY ROOM TIMES · 4 DAILY TIME SLOTS" slots={timelines[0].slots} />
+        <SlotTable title="PARTY ROOM TIMES · 5 DAILY TIME SLOTS" slots={timelines[0].slots} />
       ) : (
         <>
           <div className="mt-8 flex justify-center">
@@ -251,12 +259,12 @@ export function PartyTimelines() {
               <span className="font-extrabold">{currentRoom.roomName}:</span> {currentRoom.packageNames}
             </p>
             <p className="mt-1 text-xs text-muted sm:text-sm">
-              {currentRoom.capacityText} · 4 available time slots daily
+              {currentRoom.capacityText} · 5 available time slots daily
             </p>
           </div>
 
           <SlotTable
-            title={`${currentRoom.roomName.toUpperCase()} · 4 DAILY TIME SLOTS`}
+            title={`${currentRoom.roomName.toUpperCase()} · 5 DAILY TIME SLOTS`}
             slots={currentRoom.slots}
           />
         </>

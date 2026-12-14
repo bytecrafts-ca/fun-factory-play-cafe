@@ -173,7 +173,7 @@ export const landingPages: LandingPage[] = [
           "Supreme Fun Party ($599): 20 kids and 20 adults, two party-size pizzas.",
           "Extreme Fun Party ($699): 30 kids and 30 adults, three party-size pizzas.",
           "Ultimate Fun Party: from $999 Monday to Thursday or $1,499 Friday to Sunday for up to 50 kids with private use of the facility.",
-          "Additional children are $14.99 each and additional adults are $4.99 each. All parties include 2.5 hours in a private room.",
+          "Additional children are $14.99 each and additional adults are $4.99 each. All parties include 2 hours in a private room, plus 15 minutes setup and cleanup.",
         ],
       },
       {
@@ -211,7 +211,7 @@ export const landingPages: LandingPage[] = [
           {
             type: "text",
             value:
-              "All parties include 2.5 hours in a private room, playtime, pizza, cake, juice, water, coffee/tea for adults, e-vites, party host, setup, and cleanup.",
+              "All parties include 2 hours in a private room (plus 15 minutes setup and cleanup), playtime, pizza, cake, juice, water, coffee/tea for adults, e-vites, and a party host.",
           },
         ],
       },
@@ -437,7 +437,7 @@ export const landingPages: LandingPage[] = [
       {
         heading: "Birthday parties for Scarborough families",
         paragraphs: [
-          "Party packages start at $399 for 10 kids and include 2.5 hours in a private room, playtime, pizza, cake, juice, e-vites, and a party host who handles setup and cleanup. Larger packages fit up to 50 kids.",
+          "Party packages start at $399 for 10 kids and include 2 hours in a private room (plus setup and cleanup), playtime, pizza, cake, juice, e-vites, and a party host. Larger packages fit up to 50 kids.",
           "Many Scarborough families choose us because guests get a full indoor playground plus a private room, all in one place with easy parking.",
         ],
       },
@@ -503,7 +503,7 @@ export const landingPages: LandingPage[] = [
       {
         heading: "What every party includes",
         paragraphs: [
-          "All packages include 2.5 hours in a private room, playtime, pizza, birthday cake, juice and water, coffee or tea for adults, e-vites, and a party host who handles setup, announcements, and cleanup.",
+          "All packages include 2 hours in a private room (plus setup and cleanup), playtime, pizza, birthday cake, juice and water, coffee or tea for adults, e-vites, and a party host.",
           "Fun Party is $399 for 10 kids, Active Fun Party is $499 for 15 kids, Supreme Fun Party is $599 for 20 kids, and Extreme Fun Party is $699 for 30 kids. Ultimate Fun Party gives you private use of the facility for up to 50 kids.",
         ],
       },
@@ -757,7 +757,7 @@ export const landingPages: LandingPage[] = [
       {
         heading: "Why first birthdays work well at Fun Factory",
         paragraphs: [
-          "First birthdays are usually more about the adults than the baby. Our packages include 2.5 hours in a private room, coffee or tea for adults, pizza, cake, and juice, so grandparents, aunts, uncles, and friends are looked after.",
+          "First birthdays are usually more about the adults than the baby. Our packages include 2 hours in a private room (plus setup and cleanup), coffee or tea for adults, pizza, cake, and juice, so grandparents, aunts, uncles, and friends are looked after.",
           "Little guests get a separate toddler zone designed for younger children, away from the bigger climbing structures. Older cousins and siblings can enjoy the full playground.",
         ],
       },

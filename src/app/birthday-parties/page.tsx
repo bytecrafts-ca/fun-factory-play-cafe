@@ -69,7 +69,7 @@ const partyFaqs: FaqItem[] = [
       {
         type: "text",
         value:
-          "All parties include 2.5 hours in a private room, playtime, pizza, cake, juice, water, coffee/tea for adults, e-vites, party host, setup, and cleanup.",
+          "All parties include 2 hours in a private room (plus 15 minutes setup and cleanup), playtime, pizza, cake, juice, water, coffee/tea for adults, e-vites, and a party host.",
       },
     ],
   },
@@ -79,7 +79,7 @@ const partyFaqs: FaqItem[] = [
       {
         type: "text",
         value:
-          "Parties run for 2.5 hours with four slots daily per room. Pizza is served 30 minutes after the party starts, except for morning parties where pizza is served at 11:15 am. Cake is served 30 minutes after pizza. See the party timelines section above for the full schedule.",
+          "Both rooms share five daily slots: 9:30 to 11:30 am, 12:00 to 2:00 pm, 2:30 to 4:30 pm, 5:00 to 7:00 pm, and 7:30 to 9:30 pm. Each booking is 2 hours in the room, with 15 minutes setup before and 15 minutes cleanup after. Pizza is usually about 1 hour in, then cake 30 minutes later. See the party timelines section for the full schedule.",
       },
     ],
   },

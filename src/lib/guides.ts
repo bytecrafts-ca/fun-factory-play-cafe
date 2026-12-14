@@ -53,7 +53,7 @@ export const guides: Guide[] = [
       {
         heading: "Party ideas that work at an indoor play centre",
         paragraphs: [
-          "Classic play-and-pizza parties never go out of style. Book a package, send e-vites, and let kids burn energy on the play floor before pizza and cake in your private room. Every Fun Factory package includes 2.5 hours, playtime, pizza, birthday cake, juice, water, coffee and tea for adults, e-vites, and a party host.",
+          "Classic play-and-pizza parties never go out of style. Book a package, send e-vites, and let kids burn energy on the play floor before pizza and cake in your private room. Every Fun Factory package includes 2 hours in a private room (plus setup and cleanup), playtime, pizza, birthday cake, juice, water, coffee and tea for adults, e-vites, and a party host.",
           "Themed dress-up parties are easy here because kids are already in motion. Superhero capes, princess crowns, or sports jerseys photograph well against colourful play structures. You bring small favours or a piñata if you like. We handle the room setup and food timing.",
           "Joint sibling parties are popular when birthdays fall close together. One larger package like the Supreme Fun Party ($599 for 20 children and 20 adults) or Extreme Fun Party ($699 for 30 and 30) often costs less than two separate events and keeps cousins and classmates in one place.",
           "Tween parties work too. Kids aged 10 to 12 still love obstacle-style climbing and group games on the play floor. Book a later slot on a Friday or weekend when we are open until 8:30 pm (effective September 8, 2026 for expanded weekday hours).",
@@ -309,7 +309,7 @@ export const guides: Guide[] = [
         paragraphs: [
           "If you are budgeting a kids birthday party in Pickering, the biggest variable is venue type. Home parties can look cheap until you add pizza, cake, decor, and two hours of entertaining a crowd in your basement. Rental halls add room fees but you still supply food and cleanup.",
           "All-in-one play centre packages typically land between $400 and $700 for standard guest counts. Fun Factory packages start at $399 for the Fun Party and scale to $699 for the Extreme Fun Party. The Ultimate Fun Party is $999 Monday to Thursday or $1,499 Friday to Sunday for private use of the full facility with up to 50 children and 50 adults.",
-          "Those prices include more than a room. Every package covers 2.5 hours, private party space, playtime on the indoor playground, pizza, birthday cake, juice, water, coffee and tea for adults, e-vites, and a party host.",
+          "Those prices include more than a room. Every package covers 2 hours in a private room (plus setup and cleanup), playtime on the indoor playground, pizza, birthday cake, juice, water, coffee and tea for adults, e-vites, and a party host.",
         ],
       },
       {
@@ -615,7 +615,7 @@ export const guides: Guide[] = [
         heading: "Café service at birthday parties",
         paragraphs: [
           "Party packages include coffee and tea for adults in the private room. Juice and water for kids are part of the package too. The café supplements what is already in your room if you want specialty drinks.",
-          "Many hosts order a round of lattes when parents arrive, then let the party host run pizza and cake on schedule. Your party room is yours for 2.5 hours, so there is time to enjoy both play and café breaks.",
+          "Many hosts order a round of lattes when parents arrive, then let the party host run pizza and cake on schedule. Your party room is yours for 2 hours (plus setup and cleanup), so there is time to enjoy both play and café breaks.",
           "Follow @littlesandlattess on Instagram for seasonal specials and new menu items. The main Fun Factory account @funfactoryplay shares hours and promo updates.",
           "Tip for new parents: order at off-peak moments right after you arrive or right after the lunch rush. Lines are shorter and your drink lands while kids are still exploring.",
         ],
@@ -698,7 +698,7 @@ export const guides: Guide[] = [
         paragraphs: [
           "Some Ajax options are smaller soft-play units or restaurant party rooms without climbing structures. Fun Factory is a full indoor play centre with multi-level equipment, a toddler zone, private party rooms, and on-site café.",
           "Packages start at $399 for the Fun Party with 10 children and 10 adults. Active Fun at $499, Supreme at $599, Extreme at $699, and Ultimate at $999 weekday or $1,499 weekend scale guest counts up to a full private buyout.",
-          "Every tier includes 2.5 hours, playtime, pizza, cake, juice, water, coffee and tea for adults, e-vites, and a dedicated party host. That bundle is hard to recreate à la carte in a community hall.",
+          "Every tier includes 2 hours in a private room (plus setup and cleanup), playtime, pizza, cake, juice, water, coffee and tea for adults, e-vites, and a dedicated party host. That bundle is hard to recreate à la carte in a community hall.",
         ],
       },
       {
@@ -721,7 +721,7 @@ export const guides: Guide[] = [
       {
         heading: "Questions to ask any venue before you book",
         paragraphs: [
-          "How long is the private room yours? Fun Factory includes 2.5 hours with playtime, pizza, and cake in that window.",
+          "How long is the private room yours? Fun Factory includes 2 hours with playtime, pizza, and cake in that window, plus 15 minutes setup and cleanup.",
           "Is playtime unlimited during the party? Standard packages include play on the main floor during your slot. Ultimate includes private facility use.",
           "What food is included? Our tiers list pizza counts, cake, juice, water, and adult coffee and tea. Ask other venues about drink refills and slice counts.",
           "What happens if you go over guest count? We charge $14.99 per extra child and $4.99 per extra adult. Know the policy before invites go out.",
@@ -880,7 +880,7 @@ export const guides: Guide[] = [
       {
         heading: "What every package includes",
         paragraphs: [
-          "Before comparing tiers, know the baseline. Every Fun Factory birthday package includes 2.5 hours in a private party room, playtime on the indoor playground, pizza, birthday cake, juice, water, coffee and tea for adults, e-vites, and a party host who helps run the schedule.",
+          "Before comparing tiers, know the baseline. Every Fun Factory birthday package includes 2 hours in a private party room (plus setup and cleanup), playtime on the indoor playground, pizza, birthday cake, juice, water, coffee and tea for adults, e-vites, and a party host who helps run the schedule.",
           "Pizza toppings are cheese, pepperoni, or veggie with up to two toppings per pizza. Birthday cake can be substituted for a large pizza if your group prefers. Return visit passes are bundled so guests come back for drop-in play.",
           "Book Monday through Thursday for $50 off standard packages. Multiple birthdays in one year may qualify for 10% off each additional package. Offers cannot be combined.",
         ],
