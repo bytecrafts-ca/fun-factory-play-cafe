@@ -65,7 +65,7 @@ export function ContactForm() {
       if (!response.ok || result?.success === false || result?.success === "false") {
         throw new Error(result?.message ?? "Submission failed");
       }
-      trackGoogleAdsContactConversion();
+      trackGoogleAdsContactConversion("form");
       setStatus("sent");
     } catch {
       setMailtoHref(buildMailtoHref(emailSubject, data));

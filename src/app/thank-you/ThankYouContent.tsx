@@ -4,6 +4,7 @@ import { useSearchParams } from "next/navigation";
 import { useEffect, useRef, useState } from "react";
 import { Button } from "@/components/ui/Button";
 import { trackGoogleAdsPurchaseConversion } from "@/lib/google-ads";
+import { conversionValues } from "@/lib/conversion-values";
 import { siteConfig } from "@/lib/site";
 
 function cleanName(value: string | null) {
@@ -44,7 +45,10 @@ export function ThankYouContent() {
       sessionStorage.setItem(key, "1");
     }
     trackedPurchase.current = true;
-    trackGoogleAdsPurchaseConversion({ currency: "CAD" });
+    trackGoogleAdsPurchaseConversion({
+      currency: "CAD",
+      value: conversionValues.partyPurchase,
+    });
   }, [fromBooking]);
 
   async function copyCode() {

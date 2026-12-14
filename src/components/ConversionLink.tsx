@@ -2,7 +2,7 @@
 
 import Link from "next/link";
 import { type ReactNode } from "react";
-import { trackGoogleAdsContactConversion } from "@/lib/google-ads";
+import { trackGoogleAdsContactConversion, type ContactKind } from "@/lib/google-ads";
 
 type ConversionLinkProps = {
   href: string;
@@ -14,7 +14,15 @@ type ConversionLinkProps = {
   rel?: string;
   title?: string;
   "aria-label"?: string;
+  /** Override auto-detected contact kind */
+  contactKind?: ContactKind;
 };
+
+function detectContactKind(href: string): ContactKind {
+  if (href.startsWith("tel:")) return "phone";
+  if (href.startsWith("mailto:")) return "email";
+  return "social";
+}
 
 /**
  * Link that reports the Google Ads Contact conversion on click.
@@ -29,12 +37,13 @@ export function ConversionLink({
   rel,
   title,
   "aria-label": ariaLabel,
+  contactKind,
 }: ConversionLinkProps) {
   const isInternal = href.startsWith("/") && !href.startsWith("//");
+  const kind = contactKind ?? detectContactKind(href);
 
   function handleClick() {
-    // Fire-and-forget. Never preventDefault — that breaks phone, email, and IG.
-    trackGoogleAdsContactConversion();
+    trackGoogleAdsContactConversion(kind);
   }
 
   if (isInternal && !external) {

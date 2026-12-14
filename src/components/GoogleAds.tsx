@@ -5,6 +5,7 @@ import {
   googleAdsContactConversion,
   googleAdsId,
 } from "@/lib/google-ads";
+import { conversionValues } from "@/lib/conversion-values";
 
 /**
  * Sitewide Google Ads tag + Contact conversion helper.
@@ -49,6 +50,8 @@ export function GoogleAds() {
             };
             gtag('event', 'conversion', {
               'send_to': '${googleAdsContactConversion}',
+              'value': ${conversionValues.contactLead},
+              'currency': 'CAD',
               'event_callback': callback,
               'event_timeout': 2000
             });
