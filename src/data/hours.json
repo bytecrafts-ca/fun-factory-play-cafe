@@ -62,14 +62,14 @@
       "hours": "12:00 pm to 7:30 pm"
     },
     {
-      "date": "2026-09-14",
-      "hours": "9:30 am to 8:30 pm"
-    },
-    {
       "date": "2026-09-07",
       "hours": "Closed",
       "closed": true,
       "label": "Labour Day"
+    },
+    {
+      "date": "2026-09-14",
+      "hours": "9:30 am to 8:30 pm"
     },
     {
       "date": "2026-10-12",
@@ -109,10 +109,6 @@
       "hours": "4:00 pm to 8:00 pm"
     },
     {
-      "date": "2026-12-18",
-      "hours": "9:30 am to 8:30 pm"
-    },
-    {
       "date": "2026-12-20",
       "hours": "9:30 am to 12:30 pm, 2:45 pm to 8:30 pm"
     },
@@ -121,8 +117,37 @@
       "hours": "9:30 am to 7:30 pm"
     },
     {
+      "date": "2026-12-22",
+      "hours": "9:30 am to 7:30 pm"
+    },
+    {
+      "date": "2026-12-23",
+      "hours": "9:30 am to 7:30 pm"
+    },
+    {
+      "date": "2026-12-24",
+      "hours": "9:30 am to 4:00 pm",
+      "label": "Christmas Eve"
+    },
+    {
+      "date": "2026-12-25",
+      "hours": "Closed",
+      "closed": true,
+      "label": "Christmas"
+    },
+    {
+      "date": "2026-12-26",
+      "hours": "9:30 am to 8:30 pm",
+      "label": "Boxing Day"
+    },
+    {
       "date": "2026-12-28",
       "hours": "9:30 am to 5:00 pm"
+    },
+    {
+      "date": "2026-12-31",
+      "hours": "9:30 am to 7:00 pm",
+      "label": "New Year's Eve"
     }
   ]
 }
