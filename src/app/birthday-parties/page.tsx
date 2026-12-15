@@ -79,7 +79,7 @@ const partyFaqs: FaqItem[] = [
       {
         type: "text",
         value:
-          "Both rooms share five daily slots: 9:30 to 11:30 am, 12:00 to 2:00 pm, 2:30 to 4:30 pm, 5:00 to 7:00 pm, and 7:30 to 9:30 pm. Each booking is 2 hours in the room, with 15 minutes setup before and 15 minutes cleanup after. Pizza is usually about 1 hour in, then cake 30 minutes later. See the party timelines section for the full schedule.",
+          "Both rooms share five daily slots: 10:00 am to 12:00 pm, 12:30 to 2:30 pm, 3:00 to 5:00 pm, 5:30 to 7:30 pm, and 8:00 to 10:00 pm. Each booking is 2 hours in the room, with 15 minutes setup before and 15 minutes cleanup after. Pizza is about 1 hour in, cake about 1.5 hours in. See the party timelines section for the full schedule.",
       },
     ],
   },
