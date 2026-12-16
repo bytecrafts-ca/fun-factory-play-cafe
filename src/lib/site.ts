@@ -332,7 +332,7 @@ export const unifiedPartySlots: readonly PartyTimelineSlot[] = [
     slot: "SLOT 2",
     timeRange: "12:30 pm to 2:30 pm",
     begins: "12:30 pm",
-    pizza: "1:00 pm",
+    pizza: "1:30 pm",
     cake: "2:00 pm",
     ends: "2:30 pm",
   },
@@ -340,7 +340,7 @@ export const unifiedPartySlots: readonly PartyTimelineSlot[] = [
     slot: "SLOT 3",
     timeRange: "3:00 pm to 5:00 pm",
     begins: "3:00 pm",
-    pizza: "3:30 pm",
+    pizza: "4:00 pm",
     cake: "4:30 pm",
     ends: "5:00 pm",
   },
@@ -348,7 +348,7 @@ export const unifiedPartySlots: readonly PartyTimelineSlot[] = [
     slot: "SLOT 4",
     timeRange: "5:30 pm to 7:30 pm",
     begins: "5:30 pm",
-    pizza: "6:00 pm",
+    pizza: "6:30 pm",
     cake: "7:00 pm",
     ends: "7:30 pm",
   },
@@ -356,7 +356,7 @@ export const unifiedPartySlots: readonly PartyTimelineSlot[] = [
     slot: "SLOT 5",
     timeRange: "8:00 pm to 10:00 pm",
     begins: "8:00 pm",
-    pizza: "8:30 pm",
+    pizza: "9:00 pm",
     cake: "9:30 pm",
     ends: "10:00 pm",
   },
@@ -406,19 +406,19 @@ export const partyTimelines: readonly PartyRoomTimeline[] = [
   {
     id: "small",
     roomName: "Small Party Room",
-    packageNames: "Fun Party ($399) & Active Fun Party ($499)",
+    packageNames: "Fun ($399) & Active Fun ($499)",
     capacityText: "10 to 15 children",
     description:
-      "Fun Party (10 kids, 10 adults) uses the Small Party Room. Active Fun Party (15 kids, 15 adults) uses the Small Party Room.",
+      "Fun (10 kids, 10 adults) uses the Small Party Room. Active Fun (15 kids, 15 adults) uses the Small Party Room.",
     slots: unifiedPartySlots,
   },
   {
     id: "large",
     roomName: "Large Party Room",
-    packageNames: "Supreme Fun Party ($599) & Extreme Fun Party ($699)",
+    packageNames: "Supreme Fun ($599) & Extreme Fun ($699)",
     capacityText: "20 to 30 children",
     description:
-      "Supreme Fun Party (20 kids, 20 adults) uses the Large Party Room. Extreme Fun Party (30 kids, 30 adults) uses the Large Party Room.",
+      "Supreme Fun (20 kids, 20 adults) uses the Large Party Room. Extreme Fun (30 kids, 30 adults) uses the Large Party Room.",
     slots: unifiedPartySlots,
   },
 ] as const;
@@ -467,9 +467,9 @@ export const partyTimelineNotes = {
   durationRule:
     "Each booking includes 2 hours of private room use, plus 15 minutes for setup before and 15 minutes for cleanup after.",
   packageRooms:
-    "Fun Party uses the Small Party Room. Active Fun Party uses the Small Party Room. Supreme Fun Party uses the Large Party Room. Extreme Fun Party uses the Large Party Room.",
+    "Fun uses the Small Party Room. Active Fun uses the Small Party Room. Supreme Fun uses the Large Party Room. Extreme Fun uses the Large Party Room.",
   pizzaRule:
-    "Slot 1 pizza is at 11:00 am. For slots 2 to 5, pizza is about 30 minutes after the party starts. Cake is about 1.5 hours after the party starts. Exact times are on the schedule below.",
+    "Pizza is about 1 hour after the party starts. Cake is about 1.5 hours after the party starts. These times are a guide for the host.",
   vacateRoomBody:
     "The party room must be vacated at the designated end time. After the party is over, all guests including the host must exit the party room. No exceptions.",
   depositBold: "Non-refundable deposit of $100 + HST",
