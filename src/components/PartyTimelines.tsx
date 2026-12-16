@@ -109,7 +109,7 @@ function SlotTable({
                         <p className="mt-1 text-sm font-bold tracking-tight text-charcoal">
                           {item.timeRange}
                         </p>
-                        <p className={`text-[11px] ${style.muted}`}>2 hours private + 15 min setup/cleanup</p>
+                        <p className={`text-[11px] ${style.muted}`}>2 hours private + 30 min setup/cleanup</p>
                       </td>
 
                       <td className={`border-r ${style.cellBorder} px-4 py-4.5 text-center`}>
@@ -152,6 +152,7 @@ function SlotTable({
                 </span>
                 <span className="text-sm font-bold text-charcoal">{item.timeRange}</span>
               </div>
+              <p className={`mt-2 text-center text-[11px] ${style.muted}`}>2 hours private + 30 min setup/cleanup</p>
 
               <div className="mt-3.5 grid grid-cols-2 gap-3 text-center sm:grid-cols-4">
                 <div className={`rounded-xl ${style.pill} p-2.5`}>
@@ -271,54 +272,29 @@ export function PartyTimelines() {
       )}
 
       <div className="mt-8 space-y-3 rounded-2xl border border-charcoal/15 bg-white p-5 sm:p-6">
-        <div className="flex items-start gap-3">
+        {[
+          { title: "Rooms & packages:", body: partyTimelineNotes.packageRooms },
+          { title: "Booking length:", body: partyTimelineNotes.durationRule },
+          { title: "Pizza & Cake Timing:", body: partyTimelineNotes.pizzaRule },
+          { title: "Please Note:", body: partyTimelineNotes.vacateRoomBody },
+          { title: "Pancake Parties:", body: partyTimelineNotes.pancakeParties },
+        ].map((note, index) => (
+          <div
+            key={note.title}
+            className={`flex items-start gap-3 ${index === 0 ? "" : "border-t border-border pt-3"}`}
+          >
+            <span className="mt-0.5 inline-flex h-5 w-5 shrink-0 items-center justify-center rounded-full bg-sky text-xs font-bold text-charcoal">
+              {index + 1}
+            </span>
+            <p className="text-xs leading-relaxed text-charcoal sm:text-sm">
+              <strong className="font-bold">{note.title}</strong> {note.body}
+            </p>
+          </div>
+        ))}
+
+        <div className="flex items-start gap-3 border-t border-border pt-3">
           <span className="mt-0.5 inline-flex h-5 w-5 shrink-0 items-center justify-center rounded-full bg-sky text-xs font-bold text-charcoal">
-            1
-          </span>
-          <p className="text-xs leading-relaxed text-charcoal sm:text-sm">
-            <strong className="font-bold">Rooms &amp; packages:</strong> {partyTimelineNotes.packageRooms}
-          </p>
-        </div>
-
-        <div className="flex items-start gap-3 border-t border-border pt-3">
-          <span className="mt-0.5 inline-flex h-5 w-5 shrink-0 items-center justify-center rounded-full bg-mint text-xs font-bold text-charcoal">
-            2
-          </span>
-          <p className="text-xs leading-relaxed text-charcoal sm:text-sm">
-            <strong className="font-bold">Booking length:</strong> {partyTimelineNotes.durationRule}
-          </p>
-        </div>
-
-        <div className="flex items-start gap-3 border-t border-border pt-3">
-          <span className="mt-0.5 inline-flex h-5 w-5 shrink-0 items-center justify-center rounded-full bg-peach text-xs font-bold text-charcoal">
-            i
-          </span>
-          <p className="text-xs leading-relaxed text-charcoal sm:text-sm">
-            <strong className="font-bold">Pizza &amp; Cake Timing:</strong> {partyTimelineNotes.pizzaRule}
-          </p>
-        </div>
-
-        <div className="flex items-start gap-3 border-t border-border pt-3">
-          <span className="mt-0.5 inline-flex h-5 w-5 shrink-0 items-center justify-center rounded-full bg-sunshine text-xs font-bold text-charcoal">
-            !
-          </span>
-          <p className="text-xs leading-relaxed text-charcoal sm:text-sm">
-            <strong className="font-bold">Please Note:</strong> {partyTimelineNotes.vacateRoomBody}
-          </p>
-        </div>
-
-        <div className="flex items-start gap-3 border-t border-border pt-3">
-          <span className="mt-0.5 inline-flex h-5 w-5 shrink-0 items-center justify-center rounded-full bg-lavender text-xs font-bold text-charcoal">
-            +
-          </span>
-          <p className="text-xs leading-relaxed text-charcoal sm:text-sm">
-            <strong className="font-bold">Pancake Parties:</strong> {partyTimelineNotes.pancakeParties}
-          </p>
-        </div>
-
-        <div className="flex items-start gap-3 border-t border-border pt-3">
-          <span className="mt-0.5 inline-flex h-5 w-5 shrink-0 items-center justify-center rounded-full bg-mint text-xs font-bold text-charcoal">
-            $
+            6
           </span>
           <p className="text-xs leading-relaxed text-charcoal sm:text-sm">
             <strong className="font-bold">{partyTimelineNotes.depositBold}</strong>

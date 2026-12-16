@@ -928,7 +928,7 @@ export const guides: Guide[] = [
           {
             type: "text",
             value:
-              "Fun Party and Active Fun Party use the small party room. Supreme and Extreme use the large party room. Ultimate includes full private facility use.",
+              "Fun Party uses the small party room. Active Fun Party uses the small party room. Supreme Fun Party uses the large party room. Extreme Fun Party uses the large party room. Ultimate includes full private facility use.",
           },
         ],
       },

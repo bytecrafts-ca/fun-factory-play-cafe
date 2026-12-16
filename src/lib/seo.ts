@@ -698,7 +698,7 @@ export const pageSeo = {
   gallery: {
     title: "Photo Gallery | Fun Factory Indoor Playground Pickering",
     description:
-      "See photos of Fun Factory Play Café: indoor play structures, toddler zones, birthday parties, and family fun in Pickering, Ontario.",
+      "See photos of Fun Factory Play Café in Pickering: indoor play structures, toddler zones, birthday parties, the café, and the outside of the building.",
     path: "/gallery",
     keywords: ["indoor playground photos Pickering"],
   },

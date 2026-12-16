@@ -32,13 +32,13 @@ export default function GalleryPage() {
       />
       <PageHero
         title="Gallery"
-        subtitle="Photos from inside Fun Factory Play Café in Pickering."
+        subtitle="Photos of the play area, party rooms, café, and outside of Fun Factory in Pickering."
         accent="bubblegum"
       />
 
       <section className="section-pad bg-section-peach">
         <div className="container-main">
-          <SectionHeading title="Inside the fun" accent="peach" />
+          <SectionHeading title="Photos from Fun Factory" accent="peach" />
           <div className="mt-10">
             <GalleryGrid />
           </div>
