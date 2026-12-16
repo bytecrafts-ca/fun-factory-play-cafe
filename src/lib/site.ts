@@ -293,8 +293,8 @@ export const partyExtras = {
 export const PARTY_UNIFIED_TIMES_START = "2026-12-14";
 
 export const partyRoomInfo = {
-  smallRoom: "Small Party Room: Fun Party and Active Fun Party",
-  largeRoom: "Large Party Room: Supreme Fun Party and Extreme Fun Party",
+  smallRoom: "Small Party Room: Fun and Active Fun",
+  largeRoom: "Large Party Room: Supreme Fun and Extreme Fun",
 } as const;
 
 export type PartyTimelineSlot = {
