@@ -2,7 +2,7 @@
   "weekly": [
     {
       "day": "Monday",
-      "hours": "9:30 am to 2:00 pm"
+      "hours": "3:00 pm to 7:30 pm"
     },
     {
       "day": "Tuesday",
@@ -11,12 +11,11 @@
     },
     {
       "day": "Wednesday",
-      "hours": "Closed",
-      "closed": true
+      "hours": "3:00 pm to 7:30 pm"
     },
     {
       "day": "Thursday",
-      "hours": "12:00 pm to 7:30 pm",
+      "hours": "3:00 pm to 7:30 pm",
       "promo": "50% off admissions after 3:00 pm"
     },
     {

@@ -10,7 +10,7 @@ export const siteConfig = {
     "E-vites, party host, and more!",
   ],
   partyPromoOffers: [
-    "Book a birthday package Monday to Thursday and save $50!",
+    "Book a birthday package Monday to Thursday and save $50! Excludes private rentals.",
     "Book more birthdays and receive 10% off each additional birthday package.",
   ],
   partyPromoDisclaimer:
@@ -578,7 +578,7 @@ export const socksReminder =
   "We are a socks only facility. Socks are required for children and adults.";
 
 export const promoText =
-  "Tuesdays open 3:00 to 7:30 pm, Thursdays open 12:00 to 7:30 pm. 50% off drop-in admissions from 3:00 to 7:30 pm";
+  "Tuesdays and Thursdays open 3:00 to 7:30 pm. 50% off drop-in admissions from 3:00 to 7:30 pm";
 
 export const galleryImages = [
   {
@@ -1015,7 +1015,7 @@ export function getTodayHours(): DayHours | null {
 }
 
 export function getDropInHoursSummary(): string {
-  return "We're open Mon 9:30 am to 2:00 pm, Tue 3:00 pm to 7:30 pm, Thu 12:00 pm to 7:30 pm, and Fri to Sun 9:30 am to 8:30 pm. Closed Wednesdays.";
+  return "We're open Mon to Thu 3:00 pm to 7:30 pm, and Fri to Sun 9:30 am to 8:30 pm.";
 }
 
 export function formatSpecialHoursDate(dateStr: string, label?: string): string {

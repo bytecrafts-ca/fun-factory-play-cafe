@@ -129,7 +129,7 @@ export const guides: Guide[] = [
         paragraphs: [
           "A smooth indoor playground visit starts at home. Every child needs a signed waiver before they can play. At Fun Factory you can complete the waiver online so the front desk line moves faster when you arrive at 1420 Bayly St., Unit 15 in Pickering.",
           "Pack socks for every child and every adult. We are a socks-only facility. Reception sells socks for $3 if you need a pair. Leave outside drinks at home. Nut-free snacks from outside are welcome if you want something specific for picky eaters.",
-          "Check hours before you go. We are open Monday 9:30 am to 2:00 pm, Tuesday 3:00 pm to 7:30 pm, Thursday 12:00 pm to 7:30 pm with 50% off drop-in admissions after 3:00 pm on both days, and Friday through Sunday 9:30 am to 8:30 pm. We are closed on Wednesdays.",
+          "Check hours before you go. We are open Monday to Thursday 3:00 pm to 7:30 pm, with 50% off drop-in admissions after 3:00 pm on Tuesday and Thursday, and Friday through Sunday 9:30 am to 8:30 pm.",
         ],
       },
       {
@@ -224,7 +224,7 @@ export const guides: Guide[] = [
       {
         heading: "Making the most of a toddler visit",
         paragraphs: [
-          "Go early on Monday or weekend mornings when the crowd skews younger. Monday hours run 9:30 am to 2:00 pm, which fits nap schedules well if you arrive at opening.",
+          "Go early on weekend mornings when the crowd skews younger. Friday to Sunday hours start at 9:30 am, which fits nap schedules well if you arrive at opening.",
           "Sign the waiver online before you leave home. Pack socks for everyone. Toddlers touch everything and our facility requires socks for children and adults at all times.",
           "Bring nut-free snacks if your child has favourites we do not carry. Outside drinks are not allowed, but you can order from Littles & Lattés Café for yourself and pick up kid-friendly options on site.",
           "Stay near the toddler zone for the first twenty minutes even if your child seems confident. New spaces are exciting and sometimes overwhelming. A short warm-up before exploring the wider play floor helps.",
@@ -326,7 +326,7 @@ export const guides: Guide[] = [
         heading: "Where costs creep up (and how to avoid surprises)",
         paragraphs: [
           "Additional children are $14.99 each. Additional adults are $4.99 each. If your guest list is ten over the package limit, factor that in before you book.",
-          "Weekday parties Monday through Thursday save $50 on standard packages. That alone can cover extra guests or a small decor budget.",
+          "Weekday parties Monday through Thursday save $50 on standard packages. Private rentals are excluded. That alone can cover extra guests or a small decor budget.",
           "Booking more than one birthday in the same year? You may qualify for 10% off each additional package. Promotional offers cannot be combined, so the larger discount applies.",
           "All prices are subject to HST. Gratuity for your party host is optional but appreciated. Decor, loot bags, and themed cakes beyond our standard birthday cake are yours to bring if you want them.",
         ],
@@ -426,7 +426,7 @@ export const guides: Guide[] = [
           "Address: 1420 Bayly St., Unit 15, Pickering, ON L1W 3R4. Free parking in the plaza. Enter through the main Fun Factory doors and head to the front desk for drop-in or party check-in.",
           "Bring socks, signed waivers, and payment for admission. We accept cash, credit, and debit. Access 2 Card holders get $2 off drop-in rates.",
           "Two adults per family are included with child admission. Supervision is required at all times. Play structures are designed for active kids, so stay within sight even when you are seated.",
-          "Hours: Monday 9:30 am to 2:00 pm, Tuesday 3:00 pm to 7:30 pm, Thursday 12:00 pm to 7:30 pm (50% off admissions after 3:00 pm), Friday to Sunday 9:30 am to 8:30 pm. Closed Wednesdays. Check our contact page for holiday exceptions.",
+          "Hours: Monday to Thursday 3:00 pm to 7:30 pm (50% off admissions after 3:00 pm on Tuesday and Thursday), Friday to Sunday 9:30 am to 8:30 pm. Check our contact page for holiday exceptions.",
           "Strollers can usually stay near seating areas. Lock valuables in your car and keep phones in pockets while supervising active climbers.",
         ],
       },
@@ -518,7 +518,7 @@ export const guides: Guide[] = [
         paragraphs: [
           "Let each sibling pick one party element. One chooses balloon colours, the other picks the playlist. Shared control reduces rivalry on the day.",
           "Split gift opening at home if you worry about comparisons in front of friends. At the party, focus on games and play.",
-          "Book weekday if your combined guest list is flexible. Monday through Thursday parties save $50, which you can put toward extra guests or a joint gift they pick together.",
+          "Book weekday if your combined guest list is flexible. Monday through Thursday parties save $50, excluding private rentals, which you can put toward extra guests or a joint gift they pick together.",
           "Take a group photo on the play floor before pizza when everyone still has clean party outfits. After cake, faces get messy and energy shifts toward home time.",
         ],
       },
@@ -705,7 +705,7 @@ export const guides: Guide[] = [
         heading: "Price and promo comparison mindset",
         paragraphs: [
           "When you compare quotes, list what each venue charges extra for: pizza slices, drinks, paper goods, and time extensions. Fun Factory lists package inclusions clearly so you can match headcount to tier.",
-          "Weekday parties Monday through Thursday save $50. Ajax families with flexible schedules can book Thursday after school and still make the evening slot.",
+          "Weekday parties Monday through Thursday save $50, excluding private rentals. Ajax families with flexible schedules can book Thursday after school and still make the evening slot.",
           "Drop-in scouting visits help. Ajax parents can visit on a Tuesday or Thursday after 3:00 pm for half-price admission, walk the floor, and decide if the space fits their crowd before booking.",
         ],
       },
@@ -783,7 +783,7 @@ export const guides: Guide[] = [
         paragraphs: [
           "School breaks turn weekdays into Saturdays. Parents still work. Camps book up. Weather is unpredictable. Indoor play centres absorb that demand with open hours and drop-in admission.",
           "Fun Factory sees spikes during March break, summer weeks, and the December holidays. Plan around opening time if you want a quieter first hour, or use Tuesday and Thursday half-price afternoons after 3:00 pm when older kids are tired and toddlers thrive.",
-          "Regular hours for break-week planning: Monday 9:30 am to 2:00 pm, Tuesday 3:00 pm to 7:30 pm, Thursday 12:00 pm to 7:30 pm, and Friday to Sunday 9:30 am to 8:30 pm. Closed Wednesdays, so check the play page for special break-week hours.",
+          "Regular hours for break-week planning: Monday to Thursday 3:00 pm to 7:30 pm, and Friday to Sunday 9:30 am to 8:30 pm. Check the play page for special break-week hours.",
         ],
       },
       {
