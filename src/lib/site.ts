@@ -781,20 +781,6 @@ export const cafeMenu = {
       coldPrice: 6.5,
     },
     {
-      name: "Strawberry Matcha",
-      description:
-        "Sweet strawberry goodness paired with our signature matcha latte. Fruity, creamy, and oh-so-refreshing!",
-      image: "/cafe/strawberry-matcha.webp",
-      coldPrice: 6.5,
-    },
-    {
-      name: "Mango Matcha",
-      description:
-        "Tropical mango meets smooth matcha and milk for a vibrant, creamy blend that's as sunny as it is satisfying.",
-      image: "/cafe/mango-matcha-latte.webp",
-      coldPrice: 6.5,
-    },
-    {
       name: "Vanilla Matcha",
       description:
         "Smooth matcha blended with creamy milk and a touch of vanilla. Light, sweet, and gently comforting.",
@@ -808,6 +794,20 @@ export const cafeMenu = {
         "Our classic matcha latte, perfectly balanced and made with oat milk. Creamy, smooth, and made for you.",
       image: "/cafe/fun-factory-matcha-latte.webp",
       hotPrice: 5.5,
+      coldPrice: 6.5,
+    },
+    {
+      name: "Strawberry Matcha",
+      description:
+        "Sweet strawberry goodness paired with our signature matcha latte. Fruity, creamy, and oh-so-refreshing!",
+      image: "/cafe/strawberry-matcha.webp",
+      coldPrice: 6.5,
+    },
+    {
+      name: "Mango Matcha",
+      description:
+        "Tropical mango meets smooth matcha and milk for a vibrant, creamy blend that's as sunny as it is satisfying.",
+      image: "/cafe/mango-matcha-latte.webp",
       coldPrice: 6.5,
     },
   ],
@@ -844,16 +844,16 @@ export const cafeMenu = {
     { name: "Hot Chocolate", price: 4 },
   ],
   refreshers: [
-    { name: "Strawberry Red Bull Refresher", price: 6.5, note: "Iced" },
-    { name: "Mango Red Bull Refresher", price: 6.5, note: "Iced" },
-    { name: "Mint Mojito Red Bull Refresher", price: 6.5, note: "Iced" },
-    { name: "Cranberry Red Bull Refresher", price: 6.5, note: "Iced" },
+    { name: "Strawberry Red Bull Refresher", price: 6.5 },
+    { name: "Mango Red Bull Refresher", price: 6.5 },
+    { name: "Mint Mojito Red Bull Refresher", price: 6.5 },
+    { name: "Cranberry Red Bull Refresher", price: 6.5 },
   ],
   lemonades: [
-    { name: "Strawberry Lemonade", price: 4, note: "Iced" },
-    { name: "Mango Lemonade", price: 4, note: "Iced" },
-    { name: "Mint Mojito Lemonade", price: 4, note: "Iced" },
-    { name: "Cranberry Lemonade", price: 4, note: "Iced" },
+    { name: "Strawberry Lemonade", price: 4 },
+    { name: "Mango Lemonade", price: 4 },
+    { name: "Mint Mojito Lemonade", price: 4 },
+    { name: "Cranberry Lemonade", price: 4 },
   ],
   addOns: [
     {

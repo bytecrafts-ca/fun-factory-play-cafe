@@ -116,8 +116,8 @@ export default function CafePage() {
           <MenuCard title="Lattes" items={cafeMenu.lattes} accent="border-t-lavender/60" />
           <MenuCard title="Matcha" items={cafeMenu.matchaDrinks} accent="border-t-mint/80" />
           <MenuCard title="Teas & More" items={cafeMenu.teas} accent="border-t-sky/60" />
-          <MenuCard title="Red Bull Refreshers" items={cafeMenu.refreshers} accent="border-t-bubblegum/60" />
-          <MenuCard title="Lemonades" items={cafeMenu.lemonades} accent="border-t-peach/60" />
+          <MenuCard title="Red Bull Refreshers (Iced)" items={cafeMenu.refreshers} accent="border-t-bubblegum/60" />
+          <MenuCard title="Lemonades (Iced)" items={cafeMenu.lemonades} accent="border-t-peach/60" />
           <div className="card border-t-4 border-t-lavender/60 p-6 md:col-span-2 xl:col-span-3">
             <h2 className="text-lg font-bold text-charcoal">Add-Ons</h2>
             <ul className="mt-4 grid gap-x-10 sm:grid-cols-2 lg:grid-cols-3">
