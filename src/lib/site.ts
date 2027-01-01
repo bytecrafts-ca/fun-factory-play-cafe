@@ -826,12 +826,8 @@ export const cafeMenu = {
     { name: "Earl Grey", price: 3 },
     { name: "Peppermint Tea", price: 3 },
     { name: "Chamomile", price: 3 },
-    { name: "London Fog", price: 4.5 },
   ],
-  hotChocolate: [
-    { name: "Hot Chocolate", price: 4 },
-    { name: "White Hot Chocolate", price: 4.5 },
-  ],
+  hotChocolate: [{ name: "Hot Chocolate", price: 4 }],
   addOns: [
     {
       name: "Syrups",
