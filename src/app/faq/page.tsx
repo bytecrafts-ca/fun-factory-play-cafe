@@ -14,12 +14,7 @@ import {
   pageSeo,
   type FaqItem,
 } from "@/lib/seo";
-import {
-  getPartyBookingUrl,
-  isPartyBookingPromoActive,
-  partyBookingPromo,
-  siteConfig,
-} from "@/lib/site";
+import { getPartyBookingUrl, siteConfig } from "@/lib/site";
 
 export const revalidate = 3600;
 
@@ -74,19 +69,6 @@ function getPartyPageFaqs(partyBookingUrl: string): FaqItem[] {
         },
       ],
     },
-    ...(isPartyBookingPromoActive()
-      ? [
-          {
-            question: "Is there a discount for booking a party online?",
-            segments: [
-              {
-                type: "text" as const,
-                value: `Yes. ${partyBookingPromo.offer} ${partyBookingPromo.offerDetail} with code ${partyBookingPromo.ovatuPromoCode}. ${partyBookingPromo.disclaimer}`,
-              },
-            ],
-          },
-        ]
-      : []),
     {
       question: "Where do I book a party?",
       segments: [

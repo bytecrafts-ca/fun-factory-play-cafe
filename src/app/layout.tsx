@@ -1,13 +1,11 @@
 import type { Metadata } from "next";
 import { Plus_Jakarta_Sans } from "next/font/google";
-import { AnnouncementBar } from "@/components/AnnouncementBar";
 import { BookingClickTracker } from "@/components/BookingClickTracker";
 import { MobileBookingBar } from "@/components/MobileBookingBar";
 import { Footer } from "@/components/Footer";
 import { GoogleAds } from "@/components/GoogleAds";
 import { Header } from "@/components/Header";
 import { JsonLd } from "@/components/JsonLd";
-import { PartyPromoPopup } from "@/components/PartyPromoPopup";
 import { TopBar } from "@/components/TopBar";
 import { UtmCapture } from "@/components/UtmCapture";
 import { createPageMetadata, getGlobalSchemas, pageSeo, seoConfig } from "@/lib/seo";
@@ -70,10 +68,8 @@ export default function RootLayout({
         <BookingClickTracker />
         <JsonLd data={getGlobalSchemas()} />
         <TopBar />
-        <AnnouncementBar />
         <Header />
         <main id="main-content">{children}</main>
-        <PartyPromoPopup />
         <Footer />
         <MobileBookingBar />
       </body>

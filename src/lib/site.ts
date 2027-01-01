@@ -172,12 +172,9 @@ export const partyBookingPromo = {
   deadline: "Book and celebrate by December 31, 2026.",
   disclaimer:
     "New bookings only. Applies to party packages. Both the booking date and the party date must be on or before December 31, 2026.",
-  /** Ovatu marketing link — discount auto-applies when customers use this URL */
-  ovatuPromoUrl:
-    process.env.NEXT_PUBLIC_OVATU_PARTY_PROMO_URL ||
-    "https://the-fun-factory.book.app/book-now?voucher=SAVE10",
-  /** Code customers enter in Ovatu’s Promo code / Gift Card field at checkout */
-  ovatuPromoCode: process.env.NEXT_PUBLIC_OVATU_PARTY_PROMO_CODE || "SAVE10",
+  /** Ended Dec 31, 2026. Keep empty so booking links stay on the regular Ovatu URL. */
+  ovatuPromoUrl: process.env.NEXT_PUBLIC_OVATU_PARTY_PROMO_URL || "",
+  ovatuPromoCode: process.env.NEXT_PUBLIC_OVATU_PARTY_PROMO_CODE || "",
 } as const;
 
 /** YYYY-MM-DD in America/Toronto */
@@ -192,17 +189,13 @@ export function getTorontoCalendarDate(now = new Date()) {
   return `${get("year")}-${get("month")}-${get("day")}`;
 }
 
-/** Active from startDate through endDate inclusive, midnight Toronto */
-export function isPartyBookingPromoActive(now = new Date()) {
-  const today = getTorontoCalendarDate(now);
-  return today >= partyBookingPromo.startDate && today <= partyBookingPromo.endDate;
+/** Fall 2026 SAVE10 promo ended after December 31, 2026. */
+export function isPartyBookingPromoActive() {
+  return false;
 }
 
-/** Party booking URL — uses Ovatu promo link during the active promo window when configured */
-export function getPartyBookingUrl(now = new Date()) {
-  if (isPartyBookingPromoActive(now) && partyBookingPromo.ovatuPromoUrl) {
-    return partyBookingPromo.ovatuPromoUrl;
-  }
+/** Party booking URL. Regular Ovatu booking page now that the Dec 31 promo is over. */
+export function getPartyBookingUrl() {
   return siteConfig.ovatu.partiesUrl;
 }
 
