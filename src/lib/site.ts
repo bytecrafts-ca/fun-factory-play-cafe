@@ -761,8 +761,8 @@ export const cafeMenu = {
       name: "Chai Latte",
       description: "Warm spices and black tea blended with milk for the perfect cozy sip.",
       image: "/cafe/chai-latte.webp",
-      hotPrice: 5,
-      coldPrice: 6,
+      hotPrice: 5.5,
+      coldPrice: 6.5,
     },
     {
       name: "Fun Factory Latte",
@@ -781,21 +781,21 @@ export const cafeMenu = {
       coldPrice: 6.5,
     },
     {
-      name: "Strawberry Matcha Latte",
+      name: "Strawberry Matcha",
       description:
         "Sweet strawberry goodness paired with our signature matcha latte. Fruity, creamy, and oh-so-refreshing!",
       image: "/cafe/strawberry-matcha.webp",
       coldPrice: 6.5,
     },
     {
-      name: "Mango Matcha Latte",
+      name: "Mango Matcha",
       description:
         "Tropical mango meets smooth matcha and milk for a vibrant, creamy blend that's as sunny as it is satisfying.",
       image: "/cafe/mango-matcha-latte.webp",
       coldPrice: 6.5,
     },
     {
-      name: "Vanilla Matcha Latte",
+      name: "Vanilla Matcha",
       description:
         "Smooth matcha blended with creamy milk and a touch of vanilla. Light, sweet, and gently comforting.",
       image: "/cafe/vanilla-matcha-latte.webp",
@@ -803,7 +803,7 @@ export const cafeMenu = {
       coldPrice: 6.5,
     },
     {
-      name: "Fun Factory Matcha Latte",
+      name: "Fun Factory Matcha",
       description:
         "Our classic matcha latte, perfectly balanced and made with oat milk. Creamy, smooth, and made for you.",
       image: "/cafe/fun-factory-matcha-latte.webp",
@@ -813,34 +813,62 @@ export const cafeMenu = {
   ],
   espressoBar: [
     { name: "Espresso", hotPrice: 3.5 },
-    { name: "Cappuccino", hotPrice: 5 },
+    { name: "Americano", hotPrice: 4, coldPrice: 4.5 },
     { name: "Cortado", hotPrice: 5 },
     { name: "Flat White", hotPrice: 5 },
-    { name: "Americano", hotPrice: 4, coldPrice: 4.5 },
+    { name: "Cappuccino", hotPrice: 5 },
     { name: "Shaken Espresso", coldPrice: 5.5 },
     { name: "Brown Sugar Shaken Espresso", coldPrice: 6 },
+  ],
+  lattes: [
+    { name: "Latte", hotPrice: 5, coldPrice: 6 },
+    { name: "Vanilla Latte", hotPrice: 5.5, coldPrice: 6.5 },
+    { name: "Caramel Macchiato", hotPrice: 5.5, coldPrice: 6.5 },
+    { name: "Spanish Latte", hotPrice: 5.5, coldPrice: 6.5 },
+    { name: "Chai Latte", hotPrice: 5.5, coldPrice: 6.5 },
+    { name: "Fun Factory Latte", hotPrice: 5.5, coldPrice: 6.5 },
+    { name: "Honey Latte", hotPrice: 5.5, coldPrice: 6.5 },
+    { name: "Salted Honey Latte", hotPrice: 5.5, coldPrice: 6.5 },
+    { name: "Saffron Honey Latte", hotPrice: 5.5, coldPrice: 6.5 },
+    { name: "Dulce de Leche Latte", hotPrice: 5.5, coldPrice: 6.5 },
+    { name: "Salted Caramel Latte", hotPrice: 5.5, coldPrice: 6.5 },
+    { name: "Pumpkin Spice Latte", hotPrice: 5.5, coldPrice: 6.5 },
+    { name: "Biscoff Latte", hotPrice: 5.5, coldPrice: 6.5 },
   ],
   teas: [
     { name: "Green Tea", price: 3 },
     { name: "Black Tea", price: 3 },
     { name: "Earl Grey", price: 3 },
     { name: "Peppermint Tea", price: 3 },
-    { name: "Chamomile", price: 3 },
+    { name: "Chamomile Tea", price: 3 },
+    { name: "Hot Chocolate", price: 4 },
   ],
-  hotChocolate: [{ name: "Hot Chocolate", price: 4 }],
+  refreshers: [
+    { name: "Strawberry Red Bull Refresher", price: 6.5, note: "Iced" },
+    { name: "Mango Red Bull Refresher", price: 6.5, note: "Iced" },
+    { name: "Mint Mojito Red Bull Refresher", price: 6.5, note: "Iced" },
+    { name: "Cranberry Red Bull Refresher", price: 6.5, note: "Iced" },
+  ],
+  lemonades: [
+    { name: "Strawberry Lemonade", price: 4, note: "Iced" },
+    { name: "Mango Lemonade", price: 4, note: "Iced" },
+    { name: "Mint Mojito Lemonade", price: 4, note: "Iced" },
+    { name: "Cranberry Lemonade", price: 4, note: "Iced" },
+  ],
   addOns: [
     {
       name: "Syrups",
-      description: "Vanilla, Caramel, Strawberry, Hazelnut, Brown Sugar, Maple, Mocha, White Chocolate",
+      description: "Vanilla, Caramel, Salted Caramel, Mocha, Dulce de Leche, Biscoff",
       price: 0.5,
     },
     {
       name: "Cold Foam",
-      description: "Vanilla, Caramel, Strawberry, Chocolate, Brown Sugar, Matcha, Salted Caramel",
+      description: "Vanilla, Caramel, Salted Caramel, Mocha, Strawberry, Mango",
       price: 1,
     },
     {
-      name: "Oat Milk",
+      name: "Dairy Alternatives",
+      description: "Oat Milk, Almond Milk",
       price: 0.5,
     },
     {
@@ -849,15 +877,21 @@ export const cafeMenu = {
     },
     {
       name: "Extra Shot",
-      price: 1,
+      price: 2,
     },
   ],
   menuBoards: [
     {
-      src: "/cafe/full-menu.webp",
-      alt: "Littles & Lattés full café menu with pricing",
-      width: 1024,
-      height: 768,
+      src: "/cafe/menu-espresso-matcha.webp",
+      alt: "Littles & Lattés espresso, matcha, teas, and add-ons menu with pricing",
+      width: 1600,
+      height: 900,
+    },
+    {
+      src: "/cafe/menu-lattes-refreshers.webp",
+      alt: "Littles & Lattés lattes, Red Bull refreshers, lemonades, and add-ons menu with pricing",
+      width: 1600,
+      height: 900,
     },
     {
       src: "/cafe/specialty-lattes-menu.webp",

@@ -33,7 +33,7 @@ export function CafeMenuBoards({ boards }: { boards: readonly MenuBoard[] }) {
 
   return (
     <>
-      <div className={`mt-10 grid items-start gap-5 ${boards.length === 1 ? "mx-auto max-w-4xl" : "sm:grid-cols-2 lg:grid-cols-3"}`}>
+      <div className={`mt-10 grid items-start gap-5 ${boards.length === 1 ? "mx-auto max-w-4xl" : "sm:grid-cols-2"}`}>
         {boards.map((image) => (
           <button
             key={image.src}
@@ -42,13 +42,13 @@ export function CafeMenuBoards({ boards }: { boards: readonly MenuBoard[] }) {
             className="card group cursor-zoom-in p-2 text-left transition hover:ring-2 hover:ring-sky/50"
             aria-label={`View full size: ${image.alt}`}
           >
-            <div className="aspect-[4/3] rounded-[12px] bg-peach/10 p-3">
+            <div className="aspect-[16/10] rounded-[12px] bg-peach/10 p-3">
               <Image
                 src={image.src}
                 alt={image.alt}
                 width={image.width}
                 height={image.height}
-                sizes={boards.length === 1 ? "(max-width: 896px) 100vw, 896px" : "(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw"}
+                sizes={boards.length === 1 ? "(max-width: 896px) 100vw, 896px" : "(max-width: 640px) 100vw, 50vw"}
                 className="h-full w-full object-contain transition duration-300 group-hover:opacity-95"
               />
             </div>

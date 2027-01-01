@@ -27,6 +27,16 @@ const nextConfig: NextConfig = {
         destination: "/birthday-parties",
         permanent: true,
       },
+      {
+        source: "/menu",
+        destination: "/cafe",
+        permanent: true,
+      },
+      {
+        source: "/menus",
+        destination: "/cafe",
+        permanent: true,
+      },
     ];
   },
 };

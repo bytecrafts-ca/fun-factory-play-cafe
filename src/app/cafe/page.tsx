@@ -11,6 +11,31 @@ import { cafeMenu, siteConfig } from "@/lib/site";
 
 export const metadata = createPageMetadata(pageSeo.cafe);
 
+function MenuCard({
+  title,
+  items,
+  accent,
+}: {
+  title: string;
+  items: readonly {
+    name: string;
+    hotPrice?: number;
+    coldPrice?: number;
+    price?: number;
+    note?: string;
+  }[];
+  accent: string;
+}) {
+  return (
+    <div className={`card border-t-4 p-6 ${accent}`}>
+      <h2 className="text-lg font-bold text-charcoal">{title}</h2>
+      <div className="mt-4">
+        <CafeMenuList items={items} />
+      </div>
+    </div>
+  );
+}
+
 export default function CafePage() {
   return (
     <>
@@ -25,7 +50,7 @@ export default function CafePage() {
       />
       <PageHero
         title="Littles & Lattés Café"
-        subtitle={`Pickering's play café inside Fun Factory. ${cafeMenu.tagline} Premium coffee and matcha while kids play, with parent seating and clear sight lines to the play floor.`}
+        subtitle={`Pickering's play café inside Fun Factory. ${cafeMenu.tagline} Premium coffee, matcha, refreshers, and lemonade while kids play, with parent seating and clear sight lines to the play floor.`}
         accent="peach"
       />
 
@@ -33,7 +58,7 @@ export default function CafePage() {
         <div className="container-main mx-auto max-w-3xl text-center">
           <p className="text-sm leading-relaxed text-muted sm:text-base">
             Littles &amp; Lattés is the on-site café at Fun Factory Play Café on Bayly Street in
-            Pickering. Grab coffee, matcha, or an iced latte while your children play. It is a
+            Pickering. Grab coffee, matcha, a refresher, or lemonade while your children play. It is a
             popular playdate spot for parents who want quality drinks without leaving the building.
           </p>
           <p className="mt-4 text-sm text-muted">
@@ -86,36 +111,20 @@ export default function CafePage() {
       </section>
 
       <section className="section-pad">
-        <div className="container-main grid gap-8 md:grid-cols-2 xl:grid-cols-4">
-          <div className="card border-t-4 border-t-peach/60 p-6">
-            <h2 className="text-lg font-bold text-charcoal">Espresso Bar</h2>
-            <div className="mt-4">
-              <CafeMenuList items={cafeMenu.espressoBar} />
-            </div>
-          </div>
-          <div className="card border-t-4 border-t-mint/80 p-6">
-            <h2 className="text-lg font-bold text-charcoal">Matcha</h2>
-            <div className="mt-4">
-              <CafeMenuList items={cafeMenu.matchaDrinks} />
-            </div>
-          </div>
-          <div className="card border-t-4 border-t-sky/60 p-6">
-            <h2 className="text-lg font-bold text-charcoal">Teas</h2>
-            <div className="mt-4">
-              <CafeMenuList items={cafeMenu.teas} />
-            </div>
-            <h2 className="mt-8 text-lg font-bold text-charcoal">Hot Chocolate</h2>
-            <div className="mt-4">
-              <CafeMenuList items={cafeMenu.hotChocolate} />
-            </div>
-          </div>
-          <div className="card border-t-4 border-t-lavender/60 p-6">
+        <div className="container-main grid gap-8 md:grid-cols-2 xl:grid-cols-3">
+          <MenuCard title="Espresso Bar" items={cafeMenu.espressoBar} accent="border-t-peach/60" />
+          <MenuCard title="Lattes" items={cafeMenu.lattes} accent="border-t-lavender/60" />
+          <MenuCard title="Matcha" items={cafeMenu.matchaDrinks} accent="border-t-mint/80" />
+          <MenuCard title="Teas & More" items={cafeMenu.teas} accent="border-t-sky/60" />
+          <MenuCard title="Red Bull Refreshers" items={cafeMenu.refreshers} accent="border-t-bubblegum/60" />
+          <MenuCard title="Lemonades" items={cafeMenu.lemonades} accent="border-t-peach/60" />
+          <div className="card border-t-4 border-t-lavender/60 p-6 md:col-span-2 xl:col-span-3">
             <h2 className="text-lg font-bold text-charcoal">Add-Ons</h2>
-            <ul className="mt-4 divide-y divide-border">
+            <ul className="mt-4 grid gap-x-10 sm:grid-cols-2 lg:grid-cols-3">
               {cafeMenu.addOns.map((addon) => (
                 <li
                   key={addon.name}
-                  className="flex items-start justify-between gap-4 py-3 first:pt-0 last:pb-0"
+                  className="flex items-start justify-between gap-4 border-b border-border py-3 last:border-b-0 sm:border-b-0"
                 >
                   <div>
                     <p className="font-semibold text-charcoal">{addon.name}</p>
@@ -143,7 +152,6 @@ export default function CafePage() {
           <CafeMenuBoards boards={cafeMenu.menuBoards} />
         </div>
       </section>
-
 
       <section className="section-pad border-t border-peach/40 bg-cream">
         <div className="container-main text-center">

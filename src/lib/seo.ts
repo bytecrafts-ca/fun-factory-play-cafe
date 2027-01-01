@@ -581,9 +581,11 @@ export function getCafeMenuSchema() {
 
   const menuItems = [
     ...cafeMenu.espressoBar.map((item) => ({ name: item.name, price: toPrice(item) })),
+    ...cafeMenu.lattes.map((item) => ({ name: item.name, price: toPrice(item) })),
     ...cafeMenu.matchaDrinks.map((item) => ({ name: item.name, price: toPrice(item) })),
     ...cafeMenu.teas,
-    ...cafeMenu.hotChocolate,
+    ...cafeMenu.refreshers,
+    ...cafeMenu.lemonades,
   ];
 
   return {
@@ -676,7 +678,7 @@ export const pageSeo = {
   cafe: {
     title: "Littles & Lattés Café Pickering | Coffee at Fun Factory",
     description:
-      "Littles & Lattés Café in Pickering at Fun Factory Play Café. Premium coffee, matcha, iced lattes & snacks while kids play. View full menu & prices.",
+      "Littles & Lattés Café in Pickering at Fun Factory Play Café. Premium coffee, matcha, iced lattes, refreshers, lemonade and snacks while kids play. View full menu and prices.",
     path: "/cafe",
     keywords: [
       "Littles and Lattes Pickering",
@@ -693,7 +695,7 @@ export const pageSeo = {
       "iced coffee Pickering",
       "coffee and pastries near me",
     ],
-    ogImage: "/cafe/matcha-menu.webp",
+    ogImage: "/cafe/menu-lattes-refreshers.webp",
   },
   gallery: {
     title: "Photo Gallery | Fun Factory Indoor Playground Pickering",

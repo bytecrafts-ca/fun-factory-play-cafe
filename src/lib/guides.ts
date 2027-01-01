@@ -417,7 +417,7 @@ export const guides: Guide[] = [
         paragraphs: [
           "Outside drinks are not allowed inside Fun Factory. Water and juice for parties are included in birthday packages. For drop-in visits, order beverages from Littles & Lattés Café or plan drink breaks in the car.",
           "Nut-free outside food is allowed. Many parents pack sandwiches, fruit, or allergen-safe snacks for picky eaters. Keep snacks in a small bag and eat in designated seating areas, not on the play structures.",
-          "The café menu includes premium coffee, iced drinks, smoothies, and snacks for parents and kids. View the full menu on our café page before you visit if you want to budget for a latte and a cookie.",
+          "The café menu includes premium coffee, iced drinks, Red Bull refreshers, lemonade, and snacks for parents and kids. View the full menu on our café page before you visit if you want to budget for a latte and a cookie.",
         ],
       },
       {
@@ -592,14 +592,14 @@ export const guides: Guide[] = [
         paragraphs: [
           "Littles & Lattés is the on-site café inside Fun Factory Play Café at 1420 Bayly St., Unit 15 in Pickering. It is built for parents who want a real coffee or iced drink while kids play nearby, not a vending machine in the corner.",
           "You do not need separate admission to use the café if you are already checked in for play or attending a party. Seating is placed so you can keep an eye on the play floor while you sit down.",
-          "It is not a full restaurant. Think café menu: espresso drinks, tea, hot chocolate, smoothies, and snacks that pair well with a morning play session or afternoon party.",
+          "It is not a full restaurant. Think café menu: espresso drinks, tea, hot chocolate, refreshers, lemonade, and snacks that pair well with a morning play session or afternoon party.",
         ],
       },
       {
         heading: "Menu highlights parents order most",
         paragraphs: [
           "Hot drinks include brewed coffee, lattes, cappuccinos, and matcha. Tea options cover green, black, Earl Grey, and peppermint. Hot chocolate is a popular pick for kids who want a treat after climbing.",
-          "Iced and cold options land well on summer visits when the playground is busy. Smoothies and flavoured iced drinks are on the menu alongside standard iced coffee and lattes.",
+          "Iced and cold options land well on summer visits when the playground is busy. Red Bull refreshers, lemonade, and flavoured iced drinks are on the menu alongside standard iced coffee and lattes.",
           "Snacks and add-ons let you build a light meal without leaving the building. Check the full café page for current items and pricing before you visit.",
         ],
       },
@@ -627,7 +627,7 @@ export const guides: Guide[] = [
           "Wipe spills when you can. Staff sanitize tables throughout the day, but quick cleanup helps the next parent who needs a seat with a sight line to the slide.",
           "If you are meeting another parent for a playdate, agree on a meeting spot near the toddler zone or main seating bank. Cell service in the building can be spotty, so a physical landmark beats texting back and forth.",
           "Birthday party hosts sometimes order a round of specialty drinks when adults arrive. Budget $5 to $8 per drink beyond the included coffee and tea in your package.",
-          "Kids who finish play hot and thirsty can share a smoothie ordered at the counter while you supervise from nearby seating.",
+          "Kids who finish play hot and thirsty can share a lemonade ordered at the counter while you supervise from nearby seating.",
         ],
       },
       {
